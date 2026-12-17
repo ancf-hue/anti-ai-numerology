@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>анти-ии нумерология — числа, которые можно проверить вручную</title>
+<meta name="description" content="бесплатный социальный офлайн-проект: нумерология без нейросетей. число жизненного пути, судьбы, души, личности, квадрат пифагора, персональные циклы и совместимость — с открытой арифметикой каждого шага и озвучкой.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ancf-hue.github.io/anti-ai-numerology/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="анти-ии нумерология — числа, которые можно проверить вручную">
+<meta property="og:description" content="бесплатный офлайн-расчёт чисел по дате и имени. без нейросетей: вся арифметика показана по шагам, результат можно послушать.">
+<meta property="og:url" content="https://ancf-hue.github.io/anti-ai-numerology/">
+<meta property="og:image" content="https://ancf-hue.github.io/anti-ai-numerology/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="анти-ии нумерология — числа, которые можно проверить вручную">
+<meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="анти-ии нумерология">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ancf-hue.github.io/anti-ai-numerology/og-image.png">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" id="appleIcon" href="favicon.ico">
+<link rel="manifest" id="manifestLink">
+<meta name="theme-color" id="metaTheme" content="#070a18">
+<script>try{var t=JSON.parse(localStorage.getItem('aioffice:num:theme')||'"dark"');if(t==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
+<style>
+:root{
+  --bg0:#070a18;--bg1:#0b1024;--surf:#121a35;--surf2:#182242;--line:#2a3560;
+  --tx:#e9ecff;--mut:#93a0c8;--warm:#c8b79a;
+  --gold:#f5b83d;--amber:#ff9f1c;--cyan:#22d3ee;--violet:#a78bfa;--magenta:#ff3d81;--green:#4ade80;--red:#f43f5e;--blue:#5b8cff;
+  --goldA:rgba(245,184,61,.14);--cyanA:rgba(34,211,238,.13);--vioA:rgba(167,139,250,.14);--magA:rgba(255,61,129,.13);--greenA:rgba(74,222,128,.13);--redA:rgba(244,63,94,.13);--blueA:rgba(91,140,255,.13);
+  --btnTx:#1a1204;--shadow:0 20px 54px rgba(0,0,0,.55);--r:16px;--nav:64px;
+  --mac:var(--gold);--macA:var(--goldA);
+}
+html[data-theme="light"]{
+  --bg0:#f3f0e9;--bg1:#e9e4d8;--surf:#fffdf8;--surf2:#f6f1e6;--line:#ddd2bd;
+  --tx:#1c1a16;--mut:#6b6355;--warm:#8a7a5e;
+  --gold:#a9741a;--amber:#b45309;--cyan:#0e7490;--violet:#6d28d9;--magenta:#be185d;--green:#15803d;--red:#be123c;--blue:#3b5bdb;
+  --goldA:rgba(169,116,26,.12);--cyanA:rgba(14,116,144,.1);--vioA:rgba(109,40,217,.1);--magA:rgba(190,24,93,.1);--greenA:rgba(21,128,61,.1);--redA:rgba(190,18,60,.1);--blueA:rgba(59,91,219,.1);
+  --btnTx:#fffdf8;--shadow:0 14px 34px rgba(80,60,20,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg0);color:var(--tx);line-height:1.6;min-height:100vh;overflow-x:hidden;transition:background .35s,color .35s}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(1100px 620px at 78% -12%,transparent 58%,var(--bg0) 100%),
+  linear-gradient(rgba(245,184,61,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.03) 1px,transparent 1px);
+  background-size:auto,52px 52px,52px 52px}
+#glyphs{position:fixed;inset:0;z-index:0;pointer-events:none}
+.aur{position:fixed;z-index:0;pointer-events:none;border-radius:50%;filter:blur(95px);opacity:.55}
+.a1{width:54vw;height:54vw;left:-16vw;top:-20vw;background:radial-gradient(circle,var(--goldA),transparent 66%);animation:d1 30s ease-in-out infinite alternate}
+.a2{width:48vw;height:48vw;right:-14vw;bottom:-18vw;background:radial-gradient(circle,var(--vioA),transparent 66%);animation:d2 36s ease-in-out infinite alternate}
+.a3{width:34vw;height:34vw;left:40%;top:44%;background:radial-gradient(circle,var(--cyanA),transparent 68%);animation:d1 44s ease-in-out infinite alternate-reverse}
+@keyframes d1{to{transform:translate(8vw,6vh) scale(1.16)}}
+@keyframes d2{to{transform:translate(-7vw,-5vh) scale(1.1)}}
+.grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.055;mix-blend-mode:soft-light;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.65'/%3E%3C/svg%3E")}
+.scan{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.045;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.55) 3px 4px)}
+html[data-theme="light"] .scan{opacity:.02}
+::selection{background:var(--gold);color:var(--btnTx)}
+*{scrollbar-width:thin;scrollbar-color:var(--gold) var(--bg1)}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:var(--bg1)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold),var(--magenta));border-radius:9px;border:2px solid var(--bg1)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--amber),var(--violet))}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;border-radius:8px}
+[hidden],.hidden{display:none!important}
+svg.ic{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1220px,94vw);margin:0 auto;position:relative;z-index:1}
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--gold);color:var(--btnTx);padding:10px 16px;border-radius:0 0 10px 0;font-weight:800}
+.skip:focus{left:0}
+header{position:fixed;top:0;left:0;right:0;z-index:60;background:var(--surf);border-bottom:1px solid var(--line)}
+@supports (background:color-mix(in srgb,red,blue)){header{background:color-mix(in srgb,var(--surf) 84%,transparent);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3)}}
+.nav{display:flex;align-items:center;gap:14px;height:var(--nav)}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.logoW{width:40px;height:40px;flex:none;border-radius:11px;border:1px solid var(--line);background:linear-gradient(135deg,var(--goldA),var(--vioA));display:grid;place-items:center;overflow:hidden;position:relative}
+.logoW img{width:100%;height:100%;object-fit:contain;display:block}
+.logoW .lf{display:none;font-weight:900;font-size:.95rem;color:var(--gold)}
+.logoW.noimg img{display:none}.logoW.noimg .lf{display:block}
+.brand h1{font-size:clamp(.95rem,2.2vw,1.18rem);font-weight:900;letter-spacing:.3px;white-space:nowrap}
+.brand h1 em{font-style:normal;background:linear-gradient(92deg,var(--gold),var(--amber),var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand .tag{font-size:.68rem;color:var(--mut);letter-spacing:.4px}
+.nlinks{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nlinks a{padding:7px 11px;border-radius:9px;color:var(--mut);font-size:.84rem;font-weight:700}
+.nlinks a:hover{background:var(--surf2);color:var(--tx);text-decoration:none}
+.nlinks a.on{color:var(--gold);background:var(--goldA)}
+.nctl{display:flex;gap:7px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;font-size:.75rem;font-weight:800;border:1px solid var(--line);background:var(--surf2);color:var(--mut);white-space:nowrap}
+.chip b{color:var(--gold)}
+.ibtn{width:37px;height:37px;border-radius:10px;border:1px solid var(--line);background:var(--surf2);display:grid;place-items:center;color:var(--tx);transition:.2s}
+.ibtn:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-1px);box-shadow:0 4px 14px var(--goldA)}
+.ibtn[disabled]{opacity:.4;pointer-events:none}
+.ibtn.live{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 0 1px var(--cyanA)}
+main{position:relative;z-index:1;padding-top:var(--nav)}
+section{padding:52px 0;scroll-margin-top:calc(var(--nav) + 14px)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);background-image:linear-gradient(180deg,rgba(255,255,255,.035),transparent 42%)}
+html[data-theme="light"] .card{background-image:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 19px;border-radius:12px;font-weight:800;font-size:.88rem;color:var(--btnTx);background:linear-gradient(120deg,var(--gold),var(--amber));box-shadow:0 6px 20px var(--goldA);transition:.2s;border:1px solid transparent;min-height:42px}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07);text-decoration:none}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:var(--surf2);color:var(--tx);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--mac,var(--gold));color:var(--mac,var(--gold))}
+.btn.cy{background:linear-gradient(120deg,var(--cyan),var(--blue));color:#04121a}
+.btn.dg{background:linear-gradient(120deg,var(--red),var(--magenta));color:#fff}
+.btn.sm{padding:7px 13px;font-size:.79rem;min-height:34px}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.secH{font-size:clamp(1.4rem,3vw,2rem);font-weight:900;margin-bottom:8px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.secH svg{color:var(--gold)}
+.sub{color:var(--mut);max-width:76ch;margin-bottom:24px;font-size:.93rem}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center;padding:44px 0 26px}
+.kick{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.7rem;letter-spacing:2.6px;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.kick::before{content:"";width:26px;height:2px;background:linear-gradient(90deg,var(--cyan),var(--gold))}
+.hero h2{font-size:clamp(1.9rem,4.8vw,3.3rem);font-weight:900;line-height:1.1;letter-spacing:-.6px;margin-bottom:14px}
+.hero h2 span{background:linear-gradient(94deg,var(--gold) 8%,var(--amber) 40%,var(--magenta) 88%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:1rem;max-width:54ch;margin-bottom:20px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.stat{padding:8px 13px;border-radius:12px;border:1px solid var(--line);background:var(--surf);font-size:.76rem;color:var(--mut)}
+.stat b{display:block;font-size:1.02rem;color:var(--tx)}
+.stat b i{font-style:normal;color:var(--gold)}
+.wheelBox{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px}
+#wheel{width:min(430px,86vw);height:auto;filter:drop-shadow(0 18px 40px rgba(245,184,61,.18))}
+.wspin{transform-box:view-box;transform-origin:200px 200px;animation:spin 72s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wnode{cursor:pointer}
+.wnode circle{fill:var(--surf);stroke:var(--line);stroke-width:1.5;transition:.2s}
+.wnode text{fill:var(--mut);font-weight:900;font-size:17px;text-anchor:middle;dominant-baseline:central;font-family:ui-monospace,Menlo,monospace;transition:.2s}
+.wnode:hover circle{stroke:var(--gold);fill:var(--goldA)}
+.wnode:hover text{fill:var(--gold)}
+.wnode.act circle{fill:var(--gold);stroke:var(--amber);filter:drop-shadow(0 0 10px var(--gold))}
+.wnode.act text{fill:var(--btnTx)}
+.wnode.mst circle{stroke:var(--violet)}
+.wnode.mst text{fill:var(--violet)}
+.wnode.mst.act circle{fill:var(--violet);stroke:var(--violet)}
+.wnode.mst.act text{fill:#fff}
+.wcount{transform-box:fill-box;transform-origin:center;animation:spin 72s linear infinite reverse}
+#wheelInfo{padding:14px 16px;max-width:430px;width:100%;font-size:.86rem}
+#wheelInfo b{color:var(--gold);display:block;margin-bottom:4px}
+.calcGrid{display:grid;grid-template-columns:330px 1fr;gap:18px;align-items:start}
+.panel{padding:18px;position:sticky;top:calc(var(--nav) + 14px)}
+.panel h3{font-size:.95rem;font-weight:900;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.panel h3 svg{color:var(--gold)}
+.fld{margin-bottom:13px}
+.fld label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--mut);margin-bottom:5px}
+input[type=date],input[type=text],select{width:100%;background:var(--bg1);color:var(--tx);border:1px solid var(--line);border-radius:11px;padding:10px 12px;font:inherit;font-size:.9rem;outline:none;transition:.2s}
+input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--goldA)}
+select{cursor:pointer}
+.sw{display:flex;align-items:center;gap:9px;padding:8px 10px;border:1px solid var(--line);border-radius:11px;background:var(--bg1);margin-bottom:8px;cursor:pointer;font-size:.83rem;transition:.2s}
+.sw:hover{border-color:var(--gold)}
+.sw input{accent-color:var(--gold);width:17px;height:17px;flex:none;cursor:pointer}
+.sw span{flex:1}
+.sw small{display:block;color:var(--mut);font-size:.7rem}
+.pbtns{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.resWrap{display:flex;flex-direction:column;gap:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:12px}
+.ncard{padding:16px;position:relative;overflow:hidden;cursor:pointer;transition:.22s;border:1px solid var(--line);border-radius:var(--r);background:var(--surf);text-align:left}
+.ncard::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--nc),transparent)}
+.ncard:hover{transform:translateY(-4px);border-color:var(--nc);box-shadow:0 14px 32px rgba(0,0,0,.35)}
+.ncard .nl{display:block;font-size:.7rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--mut)}
+.ncard .nv{display:block;font-size:2.6rem;font-weight:900;line-height:1.05;color:var(--nc);font-family:ui-monospace,Menlo,monospace;margin:2px 0 4px}
+.ncard .nt{display:block;font-size:.79rem;color:var(--mut)}
+.ncard .badge{position:absolute;top:12px;right:12px;font-size:.6rem;font-weight:900;padding:2px 7px;border-radius:999px;background:var(--vioA);color:var(--violet);border:1px solid var(--violet)}
+.box{padding:18px}
+.box h4{font-size:.9rem;font-weight:900;margin-bottom:10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.box h4 svg{color:var(--cyan)}
+.steps{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.79rem;line-height:1.85;color:var(--mut);background:var(--bg1);border:1px solid var(--line);border-radius:11px;padding:13px;overflow-x:auto}
+.steps b{color:var(--gold)}
+.steps .k{color:var(--cyan)}
+.steps .v{color:var(--green)}
+.steps .m{color:var(--violet)}
+.steps div{white-space:pre-wrap;word-break:break-word}
+.matrix{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;max-width:420px}
+.mcell{padding:12px 10px;border:1px solid var(--line);border-radius:12px;background:var(--bg1);cursor:pointer;transition:.2s;text-align:center}
+.mcell:hover{border-color:var(--gold);transform:translateY(-2px)}
+.mcell.act{border-color:var(--gold);background:var(--goldA)}
+.mcell .md{display:block;font-size:.68rem;color:var(--mut);font-weight:800}
+.mcell .mc{display:block;font-family:ui-monospace,Menlo,monospace;font-size:1.25rem;font-weight:900;color:var(--gold);min-height:26px;letter-spacing:1px}
+.mcell .mn{display:block;font-size:.66rem;color:var(--mut);margin-top:2px}
+.mcell.empty .mc{color:var(--mut);opacity:.5}
+#matrixInfo{margin-top:12px;padding:12px 14px;border-radius:11px;background:var(--bg1);border:1px solid var(--line);font-size:.85rem;min-height:56px}
+#matrixInfo b{color:var(--gold)}
+.cycles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:11px}
+.cyc{padding:14px;border-radius:12px;background:var(--bg1);border:1px solid var(--line);text-align:center}
+.cyc .cl{font-size:.68rem;text-transform:uppercase;letter-spacing:.6px;color:var(--mut);font-weight:800}
+.cyc .cv{font-size:1.9rem;font-weight:900;font-family:ui-monospace,Menlo,monospace;color:var(--cyan)}
+.cyc .cd{font-size:.72rem;color:var(--mut)}
+.karm{padding:14px 16px;border-radius:12px;border:1px solid var(--magenta);background:var(--magA);font-size:.86rem}
+.karm b{color:var(--magenta)}
+.ok{padding:12px 15px;border-radius:12px;border:1px solid var(--green);background:var(--greenA);font-size:.85rem;color:var(--tx)}
+.compatRow{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}
+.compatRow .fld{flex:1;min-width:180px;margin:0}
+#compatOut{margin-top:16px}
+.compatBig{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:16px;border-radius:12px;background:var(--bg1);border:1px solid var(--line)}
+.compatBig .cn{font-size:3rem;font-weight:900;font-family:ui-monospace,Menlo,monospace;color:var(--magenta);line-height:1}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+.fchip{padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--surf2);color:var(--mut);font-size:.8rem;font-weight:800;transition:.2s}
+.fchip:hover{border-color:var(--gold);color:var(--gold)}
+.fchip.on{background:var(--gold);color:var(--btnTx);border-color:transparent}
+.numGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:14px}
+.numCard{padding:18px;transition:.25s;scroll-margin-top:calc(var(--nav) + 20px)}
+.numCard.pulse{animation:pulse 1.4s ease}
+@keyframes pulse{0%,100%{box-shadow:var(--shadow)}30%{box-shadow:0 0 0 3px var(--gold),0 14px 40px var(--goldA)}}
+.numCard .nh{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.numCard .nn{width:48px;height:48px;flex:none;border-radius:13px;display:grid;place-items:center;font-size:1.5rem;font-weight:900;font-family:ui-monospace,Menlo,monospace;color:var(--nc);background:color-mix(in srgb,var(--nc) 14%,transparent);border:1px solid var(--nc)}
+.numCard h3{font-size:1rem;font-weight:900}
+.numCard .kw{font-size:.72rem;color:var(--mut)}
+.numCard p{font-size:.85rem;color:var(--mut);margin-bottom:8px}
+.numCard ul{margin:0 0 8px;padding-left:18px;font-size:.82rem;color:var(--mut)}
+.numCard .q{font-size:.82rem;padding:9px 11px;border-left:3px solid var(--nc);background:var(--bg1);border-radius:8px;color:var(--tx)}
+.letGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:7px}
+.let{padding:9px 4px;border-radius:10px;background:var(--bg1);border:1px solid var(--line);text-align:center}
+.let .l{font-size:1.05rem;font-weight:900}
+.let .v{font-family:ui-monospace,Menlo,monospace;font-size:.9rem;color:var(--gold);font-weight:900}
+.let .t{font-size:.6rem;color:var(--mut)}
+.let.vow{border-color:var(--cyan);background:var(--cyanA)}
+.let.vow .v{color:var(--cyan)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.78rem;color:var(--mut);margin-top:12px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.histList{display:grid;gap:10px}
+.hitem{padding:13px 15px;border-radius:12px;background:var(--bg1);border:1px solid var(--line);display:flex;gap:12px;align-items:center;flex-wrap:wrap;transition:.2s}
+.hitem:hover{border-color:var(--gold)}
+.hitem .hi{flex:1;min-width:180px}
+.hitem .hd{font-size:.72rem;color:var(--mut)}
+.hitem .hn{font-weight:800;font-size:.9rem}
+.hitem .hv{font-family:ui-monospace,Menlo,monospace;color:var(--gold);font-weight:900}
+.empty{text-align:center;color:var(--mut);padding:22px;font-size:.88rem}
+.hon{padding:24px;border:1px solid var(--cyan);background:linear-gradient(180deg,var(--cyanA),transparent)}
+.hon ul{margin:0;padding-left:20px;color:var(--mut);font-size:.9rem}
+.hon li{margin-bottom:7px}
+.hon b{color:var(--tx)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.why .card{padding:20px}
+.why strong{display:flex;align-items:center;gap:8px;font-size:.95rem;margin-bottom:6px}
+.why strong svg{color:var(--gold)}
+.why p{color:var(--mut);font-size:.85rem}
+.svc{padding:24px;background:var(--surf2)}
+.svc input[type=file]{margin-top:12px;color:var(--mut);font-size:.82rem}
+.svc img{max-width:100%;border-radius:12px;margin-top:12px;display:none;border:1px solid var(--line)}
+.hint{font-size:.8rem;color:var(--mut);margin-top:9px}
+.support{padding:32px 28px;max-width:800px;margin:0 auto;text-align:center;border:1px solid var(--gold);background:linear-gradient(150deg,var(--goldA),transparent)}
+.support h2{font-size:clamp(1.3rem,3vw,1.75rem);color:var(--gold);margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:9px}
+.support p{color:var(--mut);max-width:62ch;margin:0 auto 14px;font-size:.92rem}
+.phoneRow{display:inline-flex;align-items:center;gap:11px;flex-wrap:wrap;justify-content:center;background:var(--bg1);border:1px dashed var(--gold);border-radius:14px;padding:13px 17px;margin:8px 0 12px}
+.phone{font-size:1.3rem;font-weight:900;letter-spacing:1px;color:var(--tx);cursor:pointer}
+.notes{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;color:var(--mut);font-size:.85rem;margin-bottom:14px}
+.notes span{background:var(--surf2);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.catlink{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--btnTx);background:linear-gradient(120deg,var(--gold),var(--amber));padding:11px 19px;border-radius:12px}
+.catlink:hover{opacity:.93;text-decoration:none}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);background:var(--surf);padding:30px 0;color:var(--mut);font-size:.85rem;margin-top:20px}
+.fin{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+#toasts{position:fixed;right:15px;bottom:15px;z-index:120;display:flex;flex-direction:column;gap:8px;max-width:min(350px,90vw)}
+.toast{padding:11px 15px;border-radius:12px;background:var(--surf);border:1px solid var(--line);border-left:4px solid var(--gold);font-size:.82rem;font-weight:700;box-shadow:var(--shadow);animation:tin .3s}
+.toast.ok{border-left-color:var(--green)}.toast.bad{border-left-color:var(--red)}.toast.warn{border-left-color:var(--amber)}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateX(28px)}}
+#modal{position:fixed;inset:0;z-index:130;display:grid;place-items:center;background:rgba(4,6,16,.74);backdrop-filter:blur(5px)}
+.dlg{width:min(420px,92vw);padding:24px;text-align:center}
+.dlg h3{font-size:1.05rem;font-weight:900;margin-bottom:8px}
+.dlg p{font-size:.85rem;color:var(--mut);margin-bottom:18px}
+.dlg .row{display:flex;gap:10px;justify-content:center}
+.miniSnd{width:29px;height:29px;border-radius:9px;border:1px solid var(--line);background:var(--surf2);display:inline-grid;place-items:center;color:var(--mut);transition:.2s;flex:none}
+.miniSnd:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 12px var(--cyanA)}
+.miniSnd svg.ic{width:15px;height:15px}
+.voicePanel{position:fixed;top:calc(var(--nav) + 12px);right:14px;z-index:110;width:min(345px,92vw);padding:18px;animation:tin .25s}
+.voicePanel h3{font-size:.95rem;font-weight:900;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.voicePanel h3 svg{color:var(--cyan)}
+.vpRow{margin-bottom:12px}
+.vpRow label{font-size:.71rem;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--mut);display:flex;justify-content:space-between;margin-bottom:5px}
+.vpRow label b{color:var(--cyan)}
+.vpRow select{width:100%;background:var(--bg1);color:var(--tx);border:1px solid var(--line);border-radius:9px;padding:8px;font-size:.82rem}
+.vpRow input[type=range]{width:100%;accent-color:var(--cyan)}
+.vpCheck{display:flex;gap:9px;align-items:center;font-size:.82rem;cursor:pointer;padding:7px 9px;border:1px solid var(--line);border-radius:10px;background:var(--bg1)}
+.vpCheck input{accent-color:var(--cyan);width:16px;height:16px}
+.vpBtns{display:flex;gap:7px;margin-top:12px;flex-wrap:wrap}
+.vpNote{font-size:.67rem;color:var(--mut);margin-top:10px;line-height:1.7}
+#caption{position:fixed;left:14px;bottom:14px;z-index:115;max-width:min(580px,calc(100vw - 28px));display:flex;gap:12px;align-items:center;padding:11px 14px;border-radius:13px;background:var(--surf);border:1px solid var(--cyan);box-shadow:0 12px 34px rgba(0,0,0,.45),0 0 20px var(--cyanA);animation:tin .3s}
+#caption .eq{display:flex;gap:2px;align-items:flex-end;height:17px;flex:none}
+#caption .eq i{width:3px;background:var(--cyan);border-radius:2px;animation:eqb 1s ease-in-out infinite}
+#caption .eq i:nth-child(1){height:6px}#caption .eq i:nth-child(2){height:15px;animation-delay:.15s}
+#caption .eq i:nth-child(3){height:9px;animation-delay:.3s}#caption .eq i:nth-child(4){height:13px;animation-delay:.45s}
+@keyframes eqb{50%{transform:scaleY(.32)}}
+#caption .ct{font-size:.79rem;color:var(--tx);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#caption .ibtn{width:31px;height:31px;flex:none}
+@media(max-width:1000px){.hero{grid-template-columns:1fr}.calcGrid{grid-template-columns:1fr}.panel{position:static}.nlinks{order:3;width:100%;justify-content:center}}
+@media(max-width:640px){.brand .tag{display:none}.brand h1{white-space:normal;font-size:.9rem}.nav{height:auto;padding:10px 0;flex-wrap:wrap}main{padding-top:118px}section{scroll-margin-top:132px}.chip.hs{display:none}.matrix{max-width:100%}.ncard .nv{font-size:2.2rem}.voicePanel{top:auto;bottom:74px;right:8px}#caption{bottom:8px;left:8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@media print{header,footer,.panel,.cta,#toasts,.svc,.support,.nlinks,.voicePanel,#caption{display:none!important}body{background:#fff;color:#000}.card{box-shadow:none;border:1px solid #999}}
+</style>
+</head>
+<body>
+<a class="skip" href="#calc">перейти к расчёту</a>
+<canvas id="glyphs" aria-hidden="true"></canvas>
+<div class="aur a1"></div><div class="aur a2"></div><div class="aur a3"></div>
+<div class="grain"></div><div class="scan"></div>
+
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-num" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 8h3v8M9 16h6"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 9c0 6-8 11-8 11z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h7a3 3 0 013 3v13a2.5 2.5 0 00-2.5-2.5H4z"/><path d="M20 4h-7a3 3 0 00-3 3v13a2.5 2.5 0 012.5-2.5H20z"/></symbol>
+<symbol id="i-abc" viewBox="0 0 24 24"><path d="M3 17l3.5-10L10 17M4 14h5M14 7h4a2.5 2.5 0 010 5h-4zM14 12h4.5a2.5 2.5 0 010 5H14z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-hist" viewBox="0 0 24 24"><path d="M3 12a9 9 0 109-9"/><path d="M3 4v5h5M12 7v5l3 2"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15M10 11v6M14 11v6"/></symbol>
+<symbol id="i-dice" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 109-9"/><path d="M3 4v5h5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></symbol>
+<symbol id="i-snd" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9c1.5 1.5 1.5 4.5 0 6M18.5 6.5c3 3 3 8 0 11"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9l5 6M21 9l-5 6"/></symbol>
+<symbol id="i-voice" viewBox="0 0 24 24"><path d="M12 3a3 3 0 013 3v6a3 3 0 01-6 0V6a3 3 0 013-3z"/><path d="M5 11a7 7 0 0014 0M12 18v3M8 21h8"/></symbol>
+<symbol id="i-voiceOff" viewBox="0 0 24 24"><path d="M12 3a3 3 0 013 3v6a3 3 0 01-6 0V6a3 3 0 013-3z"/><path d="M5 11a7 7 0 0014 0M12 18v3M8 21h8M3 3l18 18"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h13"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+<symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5M9 12h7M9 16h7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+<symbol id="i-cycle" viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 3v6h-6"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <span class="logoW" id="logoW"><img src="favicon.ico" alt="логотип" id="logoImg"><span class="lf">7</span></span>
+      <div><h1>анти-ии <em>нумерология</em></h1><div class="tag">офлайн · арифметика открыта · озвучка v3 финал</div></div>
+    </div>
+    <nav class="nlinks" id="nlinks" aria-label="разделы">
+      <a href="#calc">расчёт</a><a href="#compat">совместимость</a><a href="#numbers">числа</a><a href="#letters">буквы</a><a href="#honesty">честность</a><a href="#history">история</a><a href="#support">поддержать</a>
+    </nav>
+    <div class="nctl">
+      <span class="chip hs" id="chipPath">путь <b>—</b></span>
+      <button class="ibtn" id="sndBtn" aria-pressed="true" title="звуковые эффекты"><svg class="ic" id="icoSnd"><use href="#i-snd"/></svg><svg class="ic" id="icoMute" hidden><use href="#i-mute"/></svg></button>
+      <button class="ibtn" id="voiceBtn" aria-pressed="true" title="озвучка: вкл / выкл"><svg class="ic" id="icoVoiceOn"><use href="#i-voice"/></svg><svg class="ic" id="icoVoiceOff" hidden><use href="#i-voiceOff"/></svg></button>
+      <button class="ibtn" id="voiceCfgBtn" title="настройки озвучки" aria-label="настройки озвучки" aria-expanded="false"><svg class="ic"><use href="#i-sliders"/></svg></button>
+      <button class="ibtn" id="themeBtn" title="тема"><svg class="ic" id="icoMoon"><use href="#i-moon"/></svg><svg class="ic" id="icoSun" hidden><use href="#i-sun"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="hero" id="top">
+    <div>
+      <div class="kick">без нейросетей · проверяемо вручную</div>
+      <h2>числа, которые <span>можно пересчитать на бумаге</span></h2>
+      <p class="lead">введите дату рождения и имя — получите число жизненного пути, судьбы, души, личности, квадрат пифагора и персональные циклы. каждый шаг арифметики показан, а результат можно послушать: озвучка работает системным голосом устройства, без облака.</p>
+      <div class="cta">
+        <a class="btn" href="#calc"><svg class="ic"><use href="#i-calc"/></svg> рассчитать числа</a>
+        <button class="btn cy" id="heroListen"><svg class="ic"><use href="#i-voice"/></svg> послушать расчёт</button>
+        <a class="btn ghost" href="#honesty"><svg class="ic"><use href="#i-shield"/></svg> что это и чем не является</a>
+      </div>
+      <div class="stats">
+        <span class="stat"><b><i>7</i> чисел</b>профиль по дате и имени</span>
+        <span class="stat"><b><i>9</i> ячеек</b>квадрат пифагора</span>
+        <span class="stat"><b><i>0</i> сетей</b>всё в браузере</span>
+        <span class="stat"><b><i>голос</i></b>озвучка офлайн</span>
+      </div>
+    </div>
+    <div class="wheelBox">
+      <svg id="wheel" viewBox="0 0 400 400" role="img" aria-label="колесо чисел">
+        <defs>
+          <radialGradient id="cg" cx="50%" cy="45%"><stop offset="0%" stop-color="rgba(245,184,61,.30)"/><stop offset="100%" stop-color="rgba(245,184,61,0)"/></radialGradient>
+          <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5b83d"/><stop offset="1" stop-color="#ff3d81"/></linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="185" fill="url(#cg)"/>
+        <circle cx="200" cy="200" r="176" fill="none" stroke="url(#rg)" stroke-width="1.2" stroke-dasharray="3 7" opacity=".75"/>
+        <circle cx="200" cy="200" r="112" fill="none" stroke="var(--line)" stroke-width="1"/>
+        <circle cx="200" cy="200" r="72" fill="var(--surf)" stroke="var(--gold)" stroke-width="1.5"/>
+        <g class="wspin" id="wspin"></g>
+        <text id="wCenter" x="200" y="196" text-anchor="middle" dominant-baseline="central" font-size="52" font-weight="900" fill="var(--gold)" font-family="ui-monospace,Menlo,monospace">—</text>
+        <text x="200" y="232" text-anchor="middle" font-size="10" fill="var(--mut)" letter-spacing="2">ЖИЗНЕННЫЙ ПУТЬ</text>
+      </svg>
+      <div class="card" id="wheelInfo"><b>нажмите на число</b>колесо показывает базовые и мастер-числа. выберите любое — увидите значение и услышите его.</div>
+    </div>
+  </section>
+
+  <section id="calc">
+    <h2 class="secH"><svg class="ic"><use href="#i-calc"/></svg> расчёт чисел</h2>
+    <p class="sub">панель слева управляет расчётом вживую. все действия выполняются на вашем устройстве, данные никуда не отправляются.</p>
+    <div class="calcGrid">
+      <div class="card panel">
+        <h3><svg class="ic"><use href="#i-num"/></svg> параметры</h3>
+        <div class="fld"><label for="birth">дата рождения</label><input type="date" id="birth" value="1990-07-15"></div>
+        <div class="fld"><label for="fname">фио (для чисел имени)</label><input type="text" id="fname" placeholder="иванов иван иванович" value="иванов иван иванович" autocomplete="off"></div>
+        <div class="fld"><label for="system">система букв</label><select id="system"><option value="pyth">пифагорейская (русский алфавит)</option><option value="chald">халдейская (транслитерация)</option></select></div>
+        <div class="fld"><label for="detail">детализация</label><select id="detail"><option value="full">полная</option><option value="short">краткая</option></select></div>
+        <label class="sw"><input type="checkbox" id="master" checked><span>мастер-числа 11 / 22 / 33<small>не сворачивать двойные</small></span></label>
+        <label class="sw"><input type="checkbox" id="karmic" checked><span>кармический долг 13 / 14 / 16 / 19<small>отмечать в цепочке</small></span></label>
+        <label class="sw"><input type="checkbox" id="showSteps" checked><span>показывать арифметику<small>каждый шаг свёртки</small></span></label>
+        <label class="sw"><input type="checkbox" id="showMatrix" checked><span>квадрат пифагора<small>психоматрица 3 на 3</small></span></label>
+        <div class="pbtns">
+          <button class="btn cy sm" id="readAll"><svg class="ic"><use href="#i-voice"/></svg> слушать расчёт</button>
+          <button class="btn sm" id="saveBtn"><svg class="ic"><use href="#i-save"/></svg> в историю</button>
+          <button class="btn ghost sm" id="randBtn"><svg class="ic"><use href="#i-dice"/></svg> пример</button>
+          <button class="btn ghost sm" id="resetBtn"><svg class="ic"><use href="#i-reset"/></svg> сброс</button>
+          <button class="btn ghost sm" id="copyBtn"><svg class="ic"><use href="#i-copy"/></svg> копировать</button>
+          <button class="btn ghost sm" id="txtBtn"><svg class="ic"><use href="#i-doc"/></svg> .txt</button>
+        </div>
+      </div>
+      <div class="resWrap">
+        <div class="cards" id="cards"></div>
+        <div class="card box" id="stepsBox"><h4><svg class="ic"><use href="#i-eye"/></svg> арифметика по шагам <button class="miniSnd" id="readSteps" title="озвучить арифметику" aria-label="озвучить арифметику"><svg class="ic"><use href="#i-voice"/></svg></button></h4><div class="steps" id="steps"></div></div>
+        <div class="card box" id="matrixBox"><h4><svg class="ic"><use href="#i-grid"/></svg> квадрат пифагора <button class="miniSnd" id="readMatrix" title="озвучить квадрат" aria-label="озвучить квадрат"><svg class="ic"><use href="#i-voice"/></svg></button></h4><div class="matrix" id="matrix"></div><div id="matrixInfo"></div></div>
+        <div class="card box" id="cyclesBox"><h4><svg class="ic"><use href="#i-cycle"/></svg> персональные циклы на сегодня <button class="miniSnd" id="readCycles" title="озвучить циклы" aria-label="озвучить циклы"><svg class="ic"><use href="#i-voice"/></svg></button></h4><div class="cycles" id="cycles"></div></div>
+        <div id="karmicBox"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compat">
+    <h2 class="secH"><svg class="ic"><use href="#i-heart"/></svg> совместимость по датам</h2>
+    <p class="sub">число пары — сумма жизненных путей двух дат, свёрнутая до одного знака. это повод поговорить о разнице темпераментов, а не приговор.</p>
+    <div class="card box">
+      <div class="compatRow">
+        <div class="fld"><label for="dateA">дата первого человека</label><input type="date" id="dateA" value="1990-07-15"></div>
+        <div class="fld"><label for="dateB">дата второго человека</label><input type="date" id="dateB" value="1992-03-08"></div>
+        <button class="btn" id="compatBtn"><svg class="ic"><use href="#i-heart"/></svg> рассчитать пару</button>
+      </div>
+      <div id="compatOut"></div>
+    </div>
+  </section>
+
+  <section id="numbers">
+    <h2 class="secH"><svg class="ic"><use href="#i-book"/></svg> значения чисел <button class="miniSnd" id="readNums" title="озвучить справочник" aria-label="озвучить справочник"><svg class="ic"><use href="#i-voice"/></svg></button></h2>
+    <p class="sub">справочник: базовые 1–9 и мастер-числа 11, 22, 33. формулировки — культурная традиция толкования, а не диагноз и не прогноз. кнопка с микрофоном на карточке читает её вслух.</p>
+    <div class="filters" id="numFilter"></div>
+    <div class="numGrid" id="numGrid"></div>
+  </section>
+
+  <section id="letters">
+    <h2 class="secH"><svg class="ic"><use href="#i-abc"/></svg> таблица букв <button class="miniSnd" id="readLetters" title="озвучить таблицу" aria-label="озвучить таблицу"><svg class="ic"><use href="#i-voice"/></svg></button></h2>
+    <p class="sub">открытая таблица соответствий: именно по ней считается имя. голубым отмечены гласные (число души), остальные согласные дают число личности; твёрдый и мягкий знаки не учитываются.</p>
+    <div class="card box">
+      <div class="letGrid" id="letGrid"></div>
+      <div class="legend"><span><i style="background:var(--cyan)"></i>гласные → число души</span><span><i style="background:var(--gold)"></i>согласные → число личности</span><span><i style="background:var(--line)"></i>знаки не учитываются</span></div>
+      <p class="hint" id="letNote"></p>
+    </div>
+  </section>
+
+  <section id="honesty">
+    <h2 class="secH"><svg class="ic"><use href="#i-shield"/></svg> честно о методе <button class="miniSnd" id="readHonesty" title="озвучить раздел" aria-label="озвучить раздел"><svg class="ic"><use href="#i-voice"/></svg></button></h2>
+    <div class="card hon">
+      <ul id="honList">
+        <li><b>нумерология — не наука.</b> это культурная традиция работы с символами чисел. научных подтверждений предсказательной силы у неё нет.</li>
+        <li><b>мы ничего не предсказываем.</b> здесь нет прогнозов судьбы, здоровья, денег и отношений — только повод для самонаблюдения.</li>
+        <li><b>никаких нейросетей.</b> результат — обычная арифметика: сложение цифр и свёртка. каждый шаг показан, его можно пересчитать вручную.</li>
+        <li><b>данные не покидают устройство.</b> дата и имя хранятся только в вашем браузере; сервера и аналитики нет. озвучка выполняется системным голосом устройства; голоса с пометкой «онлайн» используют сеть — выбирайте «офлайн».</li>
+        <li><b>не заменяет специалиста.</b> при тяжёлых переживаниях обратитесь к живому человеку: психологу, врачу или на линию поддержки.</li>
+        <li><b>решения принимаете вы.</b> не принимайте медицинских, юридических и финансовых решений на основе чисел.</li>
+      </ul>
+      <div class="why">
+        <div class="card"><strong><svg class="ic"><use href="#i-eye"/></svg> проверяемость</strong><p>открытая арифметика и открытая таблица букв: любой шаг можно повторить на бумаге.</p></div>
+        <div class="card"><strong><svg class="ic"><use href="#i-shield"/></svg> приватность</strong><p>один файл, ноль сетевых запросов, история только в localStorage вашего браузера.</p></div>
+        <div class="card"><strong><svg class="ic"><use href="#i-heart"/></svg> бесплатно навсегда</strong><p>социальный проект без подписок, рекламы и платных «расширенных» толкований.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <h2 class="secH"><svg class="ic"><use href="#i-hist"/></svg> история расчётов</h2>
+    <p class="sub">сохраняется локально, максимум 20 записей. можно восстановить, удалить и выгрузить.</p>
+    <div class="card box">
+      <div class="pbtns" style="margin:0 0 14px">
+        <button class="btn ghost sm" id="histJson"><svg class="ic"><use href="#i-dl"/></svg> экспорт json</button>
+        <button class="btn ghost sm" id="histTxt"><svg class="ic"><use href="#i-doc"/></svg> экспорт txt</button>
+        <button class="btn dg sm" id="histClear"><svg class="ic"><use href="#i-trash"/></svg> очистить</button>
+      </div>
+      <div class="histList" id="histList"></div>
+    </div>
+  </section>
+
+  <section id="service">
+    <h2 class="secH"><svg class="ic"><use href="#i-dl"/></svg> портативная копия и картинки</h2>
+    <p class="sub">приложение — один файл и работает без сети: достаточно сохранить его. копия скачивается без ваших данных и с вшитым логотипом; картинки для соцпревью и pwa готовятся из favicon.ico.</p>
+    <div class="card svc">
+      <div class="pbtns" style="margin:0">
+        <button class="btn" id="dlOffline"><svg class="ic"><use href="#i-dl"/></svg> портативная копия (.html)</button>
+        <button class="btn ghost" id="dlAssets"><svg class="ic"><use href="#i-grid"/></svg> все 4 png</button>
+        <button class="btn ghost sm" id="dlOg">og-image</button>
+        <button class="btn ghost sm" id="dl180">180</button>
+        <button class="btn ghost sm" id="dl192">192</button>
+        <button class="btn ghost sm" id="dl512">512</button>
+        <button class="btn ghost sm" id="prevOg"><svg class="ic"><use href="#i-eye"/></svg> предпросмотр</button>
+      </div>
+      <input type="file" id="assetFile" accept=".ico,.png,image/*" aria-label="выбрать логотип">
+      <p class="hint" id="assetMsg">если favicon.ico не загружается (file://), выберите логотип вручную — после этого заработают png, манифест и вшивка иконки в портативную копию. браузер может спросить разрешение на несколько загрузок.</p>
+      <img id="ogPrev" alt="предпросмотр og-image">
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="card support">
+      <h2><svg class="ic"><use href="#i-heart"/></svg> поддержать проект</h2>
+      <p>приложение бесплатное. было и останется.<br>если проект помог вам или вашим близким — можете поддержать разработку добровольным переводом.</p>
+      <div class="phoneRow"><span class="phone" id="phone">8-920-227-56-76</span><button class="btn sm" id="copyPhone"><svg class="ic"><use href="#i-copy"/></svg> копировать номер</button></div>
+      <div class="notes"><span>деньги придут мгновенно</span><span>без комиссии</span><span>безопасно</span></div>
+      <p style="color:var(--green)">спасибо за поддержку!</p>
+      <a class="catlink" href="https://ancf-hue.github.io/" target="_blank" rel="noopener">каталог бесплатных офлайн-приложений anti-ai shield</a>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer><div class="wrap fin">
+  <span>© <span id="year">2026</span> анти-ии нумерология — бесплатный социальный проект · не наука и не прогноз</span>
+  <span><a href="https://ancf-hue.github.io/" target="_blank" rel="noopener">каталог anti-ai shield</a></span>
+</div></footer>
+
+<div class="card voicePanel" id="voicePanel" hidden>
+  <h3><svg class="ic"><use href="#i-voice"/></svg> настройки озвучки</h3>
+  <div class="vpRow"><label for="voiceSelect">голос устройства</label><select id="voiceSelect"></select></div>
+  <div class="vpRow"><label for="voiceRate">скорость <b id="rateVal">1.00</b></label><input type="range" id="voiceRate" min="0.6" max="1.6" step="0.05"></div>
+  <div class="vpRow"><label for="voiceVol">громкость <b id="volVal">0.95</b></label><input type="range" id="voiceVol" min="0" max="1" step="0.05"></div>
+  <div class="vpRow"><label for="voicePitch">тон <b id="pitchVal">1.00</b></label><input type="range" id="voicePitch" min="0.6" max="1.4" step="0.05"></div>
+  <label class="vpCheck"><input type="checkbox" id="voiceAuto"><span>читать результат после изменения параметров</span></label>
+  <div class="vpBtns">
+    <button class="btn cy sm" id="voiceTest">проверить голос</button>
+    <button class="btn ghost sm" id="voiceStop">стоп</button>
+    <button class="btn ghost sm" id="voiceClose">закрыть</button>
+  </div>
+  <p class="vpNote">озвучка работает системным голосом устройства. термины и цифры произносятся по словарю, длинные тексты читаются по частям, внизу показаны субтитры. клавиша Esc останавливает чтение и закрывает окна. если рядом с голосом стоит «онлайн», текст покидает устройство — для приватности выбирайте голос с пометкой «офлайн».</p>
+</div>
+
+<div id="caption" hidden aria-hidden="true">
+  <span class="eq"><i></i><i></i><i></i><i></i></span>
+  <span class="ct" id="capText"></span>
+  <button class="ibtn" id="capStop" title="остановить озвучку" aria-label="остановить озвучку"><svg class="ic"><use href="#i-stop"/></svg></button>
+</div>
+
+<div id="toasts" aria-live="polite"></div>
+<div id="modal" hidden><div class="card dlg" role="dialog" aria-modal="true" aria-labelledby="mT"><h3 id="mT"></h3><p id="mP"></p><div class="row"><button class="btn ghost" id="mNo">отмена</button><button class="btn dg" id="mYes">подтвердить</button></div></div></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.getElementById(s);};
+var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
+
+/* нетронутый снимок документа для портативной копии — ДО любых мутаций */
+var PRISTINE='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+
+$('year').textContent=new Date().getFullYear();
+var K={state:'aioffice:num:state',hist:'aioffice:num:hist',theme:'aioffice:num:theme',snd:'aioffice:num:snd',voice:'aioffice:num:voice',vcfg:'aioffice:num:vcfg'};
+var store={get:function(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v);}catch(e){return d;}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){return false;}},del:function(k){try{localStorage.removeItem(k);}catch(e){}}};
+
+/* ---------- фон: цифры на канвасе ---------- */
+var BG={
+  canvas:null,ctx:null,pts:[],raf:null,color:'rgba(245,184,61,',
+  refresh:function(){
+    this.color=(document.documentElement.dataset.theme==='light')?'rgba(169,116,26,':'rgba(245,184,61,';
+    if(RM&&this.ctx)this.paint();
+  },
+  init:function(){
+    this.canvas=$('glyphs');if(!this.canvas)return;
+    this.ctx=this.canvas.getContext('2d');
+    this.resize();this.refresh();
+    window.addEventListener('resize',this.resize.bind(this));
+    if(!RM)this.loop();else this.paint();
+  },
+  resize:function(){
+    if(!this.canvas)return;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    this.canvas.width=window.innerWidth*dpr;
+    this.canvas.height=window.innerHeight*dpr;
+    this.canvas.style.width=window.innerWidth+'px';
+    this.canvas.style.height=window.innerHeight+'px';
+    if(this.ctx)this.ctx.setTransform(dpr,0,0,dpr,0,0);
+    this.pts=[];
+    var n=Math.min(60,Math.floor(window.innerWidth/28));
+    for(var i=0;i<n;i++)this.pts.push({
+      x:Math.random()*window.innerWidth,y:Math.random()*window.innerHeight,
+      vx:(Math.random()-.5)*.15,vy:(Math.random()-.5)*.15,
+      ch:String(1+Math.floor(Math.random()*9)),a:.05+Math.random()*.08
+    });
+    if(RM)this.paint();
+  },
+  paint:function(){
+    if(!this.ctx)return;
+    this.ctx.clearRect(0,0,window.innerWidth,window.innerHeight);
+    this.ctx.font='600 12px ui-monospace,Menlo,monospace';
+    for(var i=0;i<this.pts.length;i++){
+      var p=this.pts[i];
+      this.ctx.fillStyle=this.color+p.a+')';
+      this.ctx.fillText(p.ch,p.x,p.y);
+    }
+  },
+  loop:function(){
+    var self=this;if(!this.ctx)return;
+    for(var i=0;i<this.pts.length;i++){
+      var p=this.pts[i];p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0)p.x=window.innerWidth;if(p.x>window.innerWidth)p.x=0;
+      if(p.y<0)p.y=window.innerHeight;if(p.y>window.innerHeight)p.y=0;
+    }
+    this.paint();
+    this.raf=requestAnimationFrame(function(){self.loop();});
+  }
+};
+
+/* ---------- звуковые эффекты ---------- */
+var sound=!!store.get(K.snd,true);
+var SFX={ctx:null,ensure:function(){try{if(!this.ctx)this.ctx=new (window.AudioContext||window.webkitAudioContext)();if(this.ctx.state==='suspended')this.ctx.resume();}catch(e){}},
+ tone:function(f,t,d,g,type){var c=this.ctx;if(!c)return;var o=c.createOscillator(),v=c.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,c.currentTime+t);v.gain.setValueAtTime(0,c.currentTime+t);v.gain.linearRampToValueAtTime(g,c.currentTime+t+.015);v.gain.exponentialRampToValueAtTime(.0001,c.currentTime+t+d);o.connect(v);v.connect(c.destination);o.start(c.currentTime+t);o.stop(c.currentTime+t+d+.05);},
+ play:function(n){if(!sound)return;this.ensure();if(!this.ctx)return;try{
+   if(n==='tick')this.tone(760,0,.05,.02,'triangle');
+   else if(n==='bell'){this.tone(523.25,0,.5,.045);this.tone(783.99,.04,.45,.028);this.tone(1046.5,.09,.4,.018);}
+   else if(n==='soft'){this.tone(392,0,.18,.03);this.tone(587.33,.06,.2,.022);}
+   else if(n==='bad')this.tone(180,0,.2,.035,'sawtooth');
+ }catch(e){}}};
+['pointerdown','keydown','touchstart'].forEach(function(ev){window.addEventListener(ev,function(){SFX.ensure();},{once:true,passive:true});});
+function syncSnd(){$('icoSnd').hidden=!sound;$('icoMute').hidden=sound;$('sndBtn').setAttribute('aria-pressed',String(sound));}
+$('sndBtn').addEventListener('click',function(){sound=!sound;store.set(K.snd,sound);syncSnd();if(sound)SFX.play('soft');toast(sound?'звук включён':'звук выключен');});
+
+/* ---------- тема ---------- */
+var theme=store.get(K.theme,'dark');if(theme!=='light')theme='dark';
+function applyTheme(){
+  document.documentElement.dataset.theme=theme;
+  $('icoMoon').hidden=theme==='light';
+  $('icoSun').hidden=theme!=='light';
+  var mt=$('metaTheme');if(mt)mt.content=theme==='light'?'#f3f0e9':'#070a18';
+  if(BG&&BG.refresh)BG.refresh();
+}
+$('themeBtn').addEventListener('click',function(){theme=theme==='dark'?'light':'dark';store.set(K.theme,theme);applyTheme();SFX.play('tick');});
+
+/* ---------- тосты / модал ---------- */
+function toast(m,t){var e=document.createElement('div');e.className='toast '+(t||'');e.textContent=m;$('toasts').appendChild(e);setTimeout(function(){e.classList.add('out');setTimeout(function(){e.remove();},320);},3000);}
+var mRes=null,mLast=null;
+function ask(t,p){return new Promise(function(r){mRes=r;mLast=document.activeElement;$('mT').textContent=t;$('mP').textContent=p;$('modal').hidden=false;$('mYes').focus();});}
+function closeM(v){$('modal').hidden=true;if(mLast&&mLast.focus){try{mLast.focus();}catch(e){}}mLast=null;if(mRes){var r=mRes;mRes=null;r(v);}}
+$('mYes').addEventListener('click',function(){closeM(true);});$('mNo').addEventListener('click',function(){closeM(false);});
+$('modal').addEventListener('click',function(e){if(e.target===$('modal'))closeM(false);});
+async function copyText(t,btn){try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);}else{var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}if(btn){var o=btn.innerHTML;btn.innerHTML='✓ скопировано';setTimeout(function(){btn.innerHTML=o;},1800);}toast('скопировано','ok');}catch(e){toast('не удалось скопировать','bad');}}
+function download(n,b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},4000);}
+function downloadData(n,u){var a=document.createElement('a');a.href=u;a.download=n;document.body.appendChild(a);a.click();a.remove();}
+
+/* ---------- словарь ---------- */
+var NUM={
+ 1:{t:'начало и воля',kw:'лидер · инициатива · самостоятельность',d:'единица — про первый шаг и право решать самому. энергия старта, которая любит ясную цель.',p:['инициативность','смелость начинать','ясная позиция'],s:['упрямство','одиночество в решениях','нетерпение к чужому темпу'],q:'где я жду разрешения, хотя могу начать сам?'},
+ 2:{t:'партнёрство и чуткость',kw:'дипломатия · баланс · союз',d:'двойка — про «мы». умение слышать другого и находить середину без потери себя.',p:['чуткость','умение договариваться','надёжность в паре'],s:['зависимость от оценки','замалчивание своих нужд','обидчивость'],q:'о чём я молчу, чтобы сохранить мир?'},
+ 3:{t:'творчество и голос',kw:'самовыражение · радость · общение',d:'тройка — про то, чтобы быть услышанным. идеи, слова, игра и лёгкость контакта.',p:['живость','творческая подача','умение вдохновлять'],s:['распыление','поверхностность','зависимость от внимания'],q:'что я хочу сказать вслух, но откладываю?'},
+ 4:{t:'опора и порядок',kw:'структура · труд · устойчивость',d:'четвёрка — про фундамент. системы, дисциплина и спокойная сила повторения.',p:['надёжность','доведение до конца','практичность'],s:['жёсткость','страх перемен','перегруз обязанностями'],q:'какая одна привычка укрепит мою опору?'},
+ 5:{t:'свобода и опыт',kw:'перемены · движение · любопытство',d:'пятёрка — про воздух и движение. новый опыт, гибкость и право менять маршрут.',p:['адаптивность','смелость к новому','живой интерес'],s:['непостоянство','побег от рутины','перегруз впечатлениями'],q:'от чего я убегаю, называя это свободой?'},
+ 6:{t:'забота и дом',kw:'ответственность · тепло · гармония',d:'шестёрка — про близких и обязательства. красота, уют и умение держать пространство для других.',p:['заботливость','верность','чувство прекрасного'],s:['гиперопека','жертва ради одобрения','контроль под видом помощи'],q:'где моя забота стала долгом, а не выбором?'},
+ 7:{t:'смысл и тишина',kw:'анализ · глубина · исследование',d:'семёрка — про внутренний кабинет. вопросы «зачем», наблюдение и честность с собой.',p:['глубина мышления','самостоятельность суждений','интуиция'],s:['изоляция','скепсис до цинизма','уход в голову от чувств'],q:'какой вопрос я задаю себе по кругу?'},
+ 8:{t:'ресурс и результат',kw:'власть · деньги · масштаб',d:'восьмёрка — про вес в мире. управление ресурсами, ответственность и честный обмен.',p:['организаторская сила','умение доводить до результата','справедливость'],s:['трудоголизм','давление','измерение себя достижениями'],q:'чем я плачу за результат — и согласен ли я?'},
+ 9:{t:'завершение и широта',kw:'милосердие · итог · отпускание',d:'девятка — про финал круга. обобщение опыта, прощение и способность отпустить.',p:['широкий взгляд','сострадание','умение завершать'],s:['спасательство','растворение в чужом','трудность ставить точку'],q:'что пора отпустить, чтобы круг замкнулся?'},
+ 11:{t:'мастер-число: вдохновение',kw:'интуиция · визионерство · нерв',d:'одиннадцать — усиленная двойка. тонкая чувствительность и способность вдохновлять, но и высокая нагрузка на нервы.',p:['озарения','вдохновение других','чуткость к смыслам'],s:['тревожность','перегрузка','разрыв между идеей и бытом'],q:'как я заземляю свою чувствительность?'},
+ 22:{t:'мастер-число: строитель',kw:'масштаб · воплощение · система',d:'двадцать два — усиленная четвёрка. способность превратить большую идею в работающую конструкцию.',p:['воплощение замысла','долгая дистанция','ответственность за многих'],s:['перфекционизм','страх не справиться','перегруз масштабом'],q:'какой один кирпич я положу сегодня?'},
+ 33:{t:'мастер-число: служение',kw:'забота · учительство · принятие',d:'тридцать три — усиленная шестёрка. редкая конфигурация щедрости и ответственности за других.',p:['безусловная поддержка','наставничество','исцеляющее присутствие'],s:['самоотречение','выгорание','спасательство'],q:'кто заботится обо мне, пока я забочусь обо всех?'}
+};
+var KARM={
+ 13:{t:'13 — труд и дисциплина',d:'традиция связывает с уроком регулярного усилия: не рывками, а понемногу и до конца.'},
+ 14:{t:'14 — свобода и мера',d:'урок умеренности: свобода работает, когда есть границы, а не когда их нет.'},
+ 16:{t:'16 — гордость и опора',d:'урок честности с собой: опора не в образе, а в реальных действиях и связях.'},
+ 19:{t:'19 — самостоятельность и эго',d:'урок баланса «я» и «мы»: просить помощь так же нормально, как давать её.'}
+};
+var CELL={
+ 1:{n:'характер',d:['мягкость, уступчивость','обычная воля','сильный характер','волевой, настойчивый','очень твёрдый','жёсткость, давление']},
+ 2:{n:'энергия',d:['мало запаса, нужен режим','энергии немного','достаток энергии','хороший запас','много энергии','избыток, нужен выход']},
+ 3:{n:'интерес',d:['интерес ситуативный','аккуратность в делах','склонность к точности','сильный интерес к системе','тяга к науке и технике','очень узкая фокусировка']},
+ 4:{n:'здоровье',d:['берегите ресурс','обычная выносливость','крепкая база','хороший запас сил','высокая выносливость','перегруз, нужен отдых']},
+ 5:{n:'логика',d:['учиться через опыт','логика ситуативная','рабочая логика','сильная логика','очень рационален','перегруз анализом']},
+ 6:{n:'труд',d:['труд по настроению','бытовая гибкость','умеет работать руками','любит порядок в делах','высокая работоспособность','трудоголизм']},
+ 7:{n:'удача',d:['опора на себя','небольшие шансы','везение через усилия','заметная удача','сильная поддержка обстоятельств','редкий поток совпадений']},
+ 8:{n:'долг',d:['свобода от обязательств','обычная ответственность','чувство долга','высокая обязательность','очень ответственный','гиперответственность']},
+ 9:{n:'память',d:['память тренируется','обычная память','хорошая память','сильная память','отличная память','перегруз информацией']}
+};
+var COMPAT={
+ 1:'пара старта: много инициативы. договоритесь, кто ведёт в каких зонах.',
+ 2:'пара союза: тепло и чуткость. следите, чтобы никто не растворялся.',
+ 3:'пара творчества: легко и весело. добавьте бытовую опору.',
+ 4:'пара опоры: надёжно и предсказуемо. оставляйте место новизне.',
+ 5:'пара движения: свобода и опыт. договоритесь о якорях и ритме.',
+ 6:'пара дома: забота и обязательства. не забывайте про личное пространство.',
+ 7:'пара глубины: тишина и смыслы. проговаривайте чувства вслух.',
+ 8:'пара результата: масштаб и ресурсы. разделяйте власть и отдых.',
+ 9:'пара завершения: широта и принятие. учитесь ставить точки вместе.',
+ 11:'пара вдохновения: тонкая настройка. берегите нервы и быт.',
+ 22:'пара строительства: большие планы. дробите на реальные шаги.',
+ 33:'пара служения: много заботы. следите за границами и отдыхом.'
+};
+var COLORS={1:'var(--gold)',2:'var(--cyan)',3:'var(--magenta)',4:'var(--green)',5:'var(--amber)',6:'var(--violet)',7:'var(--blue)',8:'var(--gold)',9:'var(--magenta)',11:'var(--violet)',22:'var(--violet)',33:'var(--violet)'};
+
+/* ---------- арифметика ---------- */
+function dsum(n){n=Math.abs(n);var s=0;while(n>0){s+=n%10;n=Math.floor(n/10);}return s;}
+function reduce(n,keep){var chain=[n],cur=n;while(cur>9&&!(keep&&(cur===11||cur===22||cur===33))){cur=dsum(cur);chain.push(cur);}return {v:cur,chain:chain};}
+function karmicIn(chain){var out=[];for(var i=0;i<chain.length;i++){if(KARM[chain[i]]&&out.indexOf(chain[i])<0)out.push(chain[i]);}return out;}
+var RU='абвгдеёжзийклмнопрстуфхцчшщъыьэюя';
+var VOW='аеёиоуыэюя';
+var TR={а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'kh',ц:'ts',ч:'ch',ш:'sh',щ:'shch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya'};
+var CH={a:1,b:2,c:3,d:4,e:5,f:8,g:3,h:5,i:1,j:1,k:2,l:3,m:4,n:5,o:7,p:8,q:1,r:2,s:3,t:4,u:6,v:6,w:6,x:5,y:1,z:7};
+function letterVal(ch,sys){if(sys==='pyth'){var i=RU.indexOf(ch);return i<0?0:(i%9)+1;}var t=TR[ch]||'',s=0;for(var k=0;k<t.length;k++)s+=CH[t[k]]||0;return s;}
+function isVowel(ch){return VOW.indexOf(ch)>=0;}
+function nameParts(name,sys){
+  var s=String(name||'').toLowerCase().replace(/[^а-яё\s-]/g,'');
+  var all=0,vow=0,con=0,used=0;
+  for(var i=0;i<s.length;i++){var c=s[i];if(RU.indexOf(c)<0||c==='ъ'||c==='ь')continue;
+    var v=letterVal(c,sys);all+=v;used++;if(isVowel(c))vow+=v;else con+=v;}
+  return {all:all,vow:vow,con:con,count:used};
+}
+function dateDigits(iso){var p=String(iso||'').split('-');if(p.length!==3)return null;
+  var y=p[0],m=p[1],d=p[2];if(!/^\d{4}$/.test(y)||!/^\d{2}$/.test(m)||!/^\d{2}$/.test(d))return null;
+  var Y=+y,M=+m,D=+d;
+  var dt=new Date(Y,M-1,D);if(Y<100)dt.setFullYear(Y);
+  if(dt.getFullYear()!==Y||dt.getMonth()!==M-1||dt.getDate()!==D)return null;
+  return {y:y,m:m,d:d,str:d+m+y,day:D,month:M,year:Y};}
+function compute(st){
+  var keep=st.master,dd=dateDigits(st.birth);if(!dd)return null;
+  var digits=dd.str.split('').map(Number);
+  var sum=digits.reduce(function(a,b){return a+b;},0);
+  var lp=reduce(sum,keep);
+  var np=nameParts(st.name,st.system);
+  var ex=np.count?reduce(np.all,keep):null;
+  var so=np.count?reduce(np.vow,keep):null;
+  var pe=np.count?reduce(np.con,keep):null;
+  var bd=reduce(dd.day,keep);
+  var mat=ex?reduce(lp.v+ex.v,keep):null;
+  var now=new Date();
+  var py=reduce(dsum(dd.day)+dsum(dd.month)+dsum(now.getFullYear()),keep);
+  var pm=reduce(py.v+dsum(now.getMonth()+1),keep);
+  var pd=reduce(pm.v+dsum(now.getDate()),keep);
+  var w1=sum,w2=dsum(w1),firstDigit=parseInt(String(dd.day)[0],10),w3=w1-2*firstDigit,w4=dsum(Math.abs(w3));
+  var pool=dd.str+String(w1)+String(w2)+String(Math.abs(w3))+String(w4);
+  var counts={};for(var i=1;i<=9;i++)counts[i]=0;
+  for(var j=0;j<pool.length;j++){var n=+pool[j];if(n>=1&&n<=9)counts[n]++;}
+  var karm=[];[lp,ex,so,pe,bd,mat,py,pm,pd].forEach(function(r){if(r)karmicIn(r.chain).forEach(function(k){if(karm.indexOf(k)<0)karm.push(k);});});
+  return {dd:dd,sum:sum,lp:lp,ex:ex,so:so,pe:pe,bd:bd,mat:mat,py:py,pm:pm,pd:pd,np:np,work:[w1,w2,w3,w4],firstDigit:firstDigit,pool:pool,counts:counts,karm:st.karmic?karm:[],now:now};
+}
+
+/* ---------- состояние ---------- */
+var DEF={birth:'1990-07-15',name:'иванов иван иванович',system:'pyth',detail:'full',master:true,karmic:true,showSteps:true,showMatrix:true};
+var st=Object.assign({},DEF,store.get(K.state,{}));
+function sanitizeState(){
+  if(typeof st.birth!=='string'||!dateDigits(st.birth))st.birth=DEF.birth;
+  if(typeof st.name!=='string')st.name=DEF.name;
+  if(st.system!=='pyth'&&st.system!=='chald')st.system='pyth';
+  if(st.detail!=='full'&&st.detail!=='short')st.detail='full';
+  ['master','karmic','showSteps','showMatrix'].forEach(function(k){st[k]=!!st[k];});
+}
+sanitizeState();
+var R=null,lastCenter=null;
+function saveState(){store.set(K.state,st);}
+function syncInputs(){$('birth').value=st.birth;$('fname').value=st.name;$('system').value=st.system;$('detail').value=st.detail;
+ $('master').checked=st.master;$('karmic').checked=st.karmic;$('showSteps').checked=st.showSteps;$('showMatrix').checked=st.showMatrix;}
+function chainStr(r){return st.detail==='short'?String(r.v):r.chain.join(' → ');}
+
+/* ---------- озвучка v3 ---------- */
+var voiceOn=!!store.get(K.voice,true);
+var vcfg=Object.assign({rate:1,pitch:1,vol:.95,voice:'',auto:false},store.get(K.vcfg,{}));
+function clampCfg(){
+  vcfg.rate=Math.min(1.6,Math.max(.6,isFinite(+vcfg.rate)?+vcfg.rate:1));
+  vcfg.pitch=Math.min(1.4,Math.max(.6,isFinite(+vcfg.pitch)?+vcfg.pitch:1));
+  vcfg.vol=Math.min(1,Math.max(0,isFinite(+vcfg.vol)?+vcfg.vol:.95));
+  vcfg.auto=!!vcfg.auto;
+  vcfg.voice=typeof vcfg.voice==='string'?vcfg.voice:'';
+}
+clampCfg();
+function saveVoice(){store.set(K.voice,voiceOn);store.set(K.vcfg,vcfg);}
+
+var MONTHS=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+var PRON=[
+  [/(^|[^а-яё])фио([^а-яё]|$)/giu,'$1эф и о$2'],
+  [/(^|[^а-яё])json([^а-яё]|$)/giu,'$1джейсон$2'],
+  [/(^|[^а-яё])txt([^а-яё]|$)/giu,'$1ти икс ти$2'],
+  [/(^|[^а-яё])png([^а-яё]|$)/giu,'$1пи эн джи$2'],
+  [/(^|[^а-яё])og-image([^а-яё]|$)/giu,'$1оу джи имидж$2'],
+  [/(^|[^а-яё])favicon([^а-яё]|$)/giu,'$1фавикон$2'],
+  [/(^|[^а-яё])localstorage([^а-яё]|$)/giu,'$1локальное хранилище$2'],
+  [/(^|[^а-яё])pwa([^а-яё]|$)/giu,'$1пэ вэ а$2'],
+  [/anti-ai shield/giu,'анти ии шилд'],
+  [/ancf-hue\.github\.io/giu,'каталог анти ии шилд'],
+  [/3\s*на\s*3/giu,'три на три'],
+  [/3×3/gu,'три на три'],
+  [/11\s*\/\s*22\s*\/\s*33/gu,'одиннадцать, двадцать два, тридцать три'],
+  [/13\s*\/\s*14\s*\/\s*16\s*\/\s*19/gu,'тринадцать, четырнадцать, шестнадцать, девятнадцать'],
+  [/→/gu,' затем '],
+  [/·/gu,', '],
+  [/—/gu,', '],
+  [/(\d)\s*\/\s*(\d)/gu,'$1 из $2'],
+  [/%/gu,' процентов'],
+  [/\+/gu,' плюс '],
+  [/=/gu,' равно ']
+];
+var HAS_UP=false;try{new RegExp('\\p{Extended_Pictographic}','u');HAS_UP=true;}catch(e){}
+function stripEmoji(s){
+  s=String(s==null?'':s);
+  if(HAS_UP){try{return s.replace(/\p{Extended_Pictographic}/gu,'');}catch(e){}}
+  try{return s.replace(/[\u2600-\u27BF\uFE0F]/g,'').replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g,'');}catch(e){return s;}
+}
+
+var Voice={
+  supported:('speechSynthesis' in window)&&('SpeechSynthesisUtterance' in window),
+  voices:[],voice:null,queue:[],busy:false,key:null,wd:null,rt:null,capT:null,_gen:0,_wired:false,_polling:false,
+
+  init:function(){
+    if(!this.supported){
+      var vb=$('voiceBtn'),vc=$('voiceCfgBtn');
+      if(vb){vb.disabled=true;vb.title='озвучка не поддерживается браузером';}
+      if(vc)vc.disabled=true;
+      this.sync();return;
+    }
+    var self=this,unlocked=false;
+    var unlock=function(){
+      if(unlocked)return;unlocked=true;
+      if(!voiceOn)return;
+      try{var u=new SpeechSynthesisUtterance('готово');u.volume=0.01;u.lang='ru-RU';window.speechSynthesis.speak(u);}catch(e){}
+    };
+    ['pointerdown','keydown','touchstart'].forEach(function(ev){window.addEventListener(ev,unlock,{once:true,passive:true});});
+
+    var pick=function(){
+      var all=[];try{all=window.speechSynthesis.getVoices()||[];}catch(e){all=[];}
+      var ru=all.filter(function(v){return v&&((/^ru/i.test(v.lang||''))||/russian/i.test(v.name||''));});
+      ru.sort(function(a,b){return (b.localService?1:0)-(a.localService?1:0);});
+      self.voices=ru;
+      var saved=null;
+      if(vcfg.voice){
+        saved=ru.filter(function(v){return v.name===vcfg.voice;})[0]||null;
+        if(!saved){vcfg.voice='';saveVoice();}
+      }
+      self.voice=saved||ru[0]||null;
+      self.fill();
+    };
+    pick();
+    if(!this._wired){
+      this._wired=true;
+      try{window.speechSynthesis.onvoiceschanged=function(){pick();};}catch(e){}
+      this.wire();
+    }
+    if(!this._polling){
+      this._polling=true;var tries=0;
+      (function poll(){try{pick();}catch(e){}if(self.voices.length===0&&tries++<24)setTimeout(poll,250);else self._polling=false;})();
+    }
+    this.sync();
+  },
+
+  fill:function(){
+    var s=$('voiceSelect');if(!s)return;
+    var html='<option value="">авто: русский голос устройства</option>';
+    for(var i=0;i<this.voices.length;i++){
+      var v=this.voices[i];
+      var label=v.name+(v.localService?' (офлайн)':' (онлайн)');
+      html+='<option value="'+esc(v.name)+'">'+esc(label)+'</option>';
+    }
+    s.innerHTML=html;s.value=vcfg.voice||'';
+  },
+
+  wire:function(){
+    var r=$('voiceRate'),v=$('voiceVol'),p=$('voicePitch'),s=$('voiceSelect'),a=$('voiceAuto');
+    if(r){r.value=vcfg.rate;if($('rateVal'))$('rateVal').textContent=(+vcfg.rate).toFixed(2);}
+    if(v){v.value=vcfg.vol;if($('volVal'))$('volVal').textContent=(+vcfg.vol).toFixed(2);}
+    if(p){p.value=vcfg.pitch;if($('pitchVal'))$('pitchVal').textContent=(+vcfg.pitch).toFixed(2);}
+    if(a)a.checked=!!vcfg.auto;
+    if(r)r.oninput=function(){vcfg.rate=+r.value;if($('rateVal'))$('rateVal').textContent=(+r.value).toFixed(2);saveVoice();};
+    if(v)v.oninput=function(){vcfg.vol=+v.value;if($('volVal'))$('volVal').textContent=(+v.value).toFixed(2);saveVoice();};
+    if(p)p.oninput=function(){vcfg.pitch=+p.value;if($('pitchVal'))$('pitchVal').textContent=(+p.value).toFixed(2);saveVoice();};
+    if(a)a.onchange=function(){vcfg.auto=a.checked;saveVoice();};
+    if(s)s.onchange=function(){
+      vcfg.voice=s.value;saveVoice();
+      Voice.voice=Voice.voices.filter(function(x){return x.name===s.value;})[0]||Voice.voices[0]||null;
+    };
+  },
+
+  norm:function(t){
+    t=stripEmoji(t);
+    t=t.replace(/[✓✗→←]/g,' ');
+    for(var i=0;i<PRON.length;i++){try{t=t.replace(PRON[i][0],PRON[i][1]);}catch(e){}}
+    return t.replace(/\s+/g,' ').trim();
+  },
+
+  chunks:function(text){
+    text=String(text||'').trim();if(!text)return [];
+    var parts=text.match(/[^.!?;]+[.!?;]?/g)||[text];
+    var out=[],buf='';
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i];
+      while(p.length>140){
+        var cut=p.lastIndexOf(',',140);
+        if(cut<60)cut=p.lastIndexOf(' ',140);
+        if(cut<60)cut=140;
+        if(buf){out.push(buf.trim());buf='';}
+        out.push(p.slice(0,cut+1).trim());
+        p=p.slice(cut+1).trim();
+      }
+      if((buf+p).length>140){if(buf)out.push(buf.trim());buf=p;}else buf+=p;
+    }
+    if(buf.trim())out.push(buf.trim());
+    return out.length?out:[text];
+  },
+
+  say:function(t,o){
+    if(!this.supported||!voiceOn)return;
+    o=o||{};
+    var c=this.norm(t);if(!c)return;
+    var k=o.key||c;
+    var isHigh=o.priority==='high';
+    var isAuto=o.key==='summary'||o.key==='auto';
+    if(isAuto){
+      for(var i=0;i<this.queue.length;i++){var q=this.queue[i];if(q.key===k&&q.full===c)return;}
+    }
+    var item={key:k,full:c,chunks:this.chunks(c),ci:0,gen:0};
+    if(isHigh){this.stop();item.gen=this._gen;this.queue.unshift(item);}
+    else{item.gen=this._gen;this.queue.push(item);if(this.queue.length>5)this.queue.splice(1,1);}
+    this.drain();
+  },
+
+  drain:function(){
+    if(this.busy||!this.queue.length||!this.supported)return;
+    var it=this.queue[0];
+    if(it.gen!==this._gen){this.queue.shift();this.drain();return;}
+    if(it.ci>=it.chunks.length){this.queue.shift();this.drain();return;}
+    var tx=it.chunks[it.ci],self=this,myGen=it.gen,fin=false;
+    this.busy=true;this.key=it.key;this.cap(tx);
+    var vb=$('voiceBtn');if(vb)vb.classList.add('live');
+
+    var done=function(){
+      if(fin)return;fin=true;
+      if(self._gen!==myGen)return; /* устаревшее событие: stop() уже всё почистил */
+      clearTimeout(self.wd);clearInterval(self.rt);self.wd=null;self.rt=null;
+      self.busy=false;
+      if(self.queue[0]!==it)return;
+      it.ci++;
+      if(it.ci>=it.chunks.length){self.queue.shift();self.key=null;self.capSoon();}
+      self.drain();
+    };
+
+    try{
+      var u=new SpeechSynthesisUtterance(tx);
+      if(this.voice&&/^ru/i.test(this.voice.lang||'')){u.voice=this.voice;u.lang=this.voice.lang;}else u.lang='ru-RU';
+      u.rate=vcfg.rate;u.pitch=vcfg.pitch;u.volume=vcfg.vol;
+      u.onend=done;
+      u.onerror=function(e){if(window.console)console.warn('speech error:',e&&e.error);done();};
+      window.speechSynthesis.speak(u);
+
+      var words=tx.split(/\s+/).length;
+      var budget=Math.max(6000,words*600/Math.max(.5,vcfg.rate)+5000);
+      var t0=Date.now();
+      var arm=function(){
+        self.wd=setTimeout(function(){
+          if(fin)return;
+          var sp=false;try{sp=window.speechSynthesis.speaking;}catch(e){}
+          if(!sp){done();return;}
+          if(Date.now()-t0>budget*3){try{window.speechSynthesis.cancel();}catch(e){}done();return;}
+          arm();
+        },budget);
+      };
+      arm();
+      this.rt=setInterval(function(){try{if(window.speechSynthesis.paused)window.speechSynthesis.resume();}catch(e){}},8000);
+    }catch(e){done();}
+  },
+
+  stop:function(){
+    this.key=null;this._gen++;
+    if(this.supported){try{window.speechSynthesis.cancel();}catch(e){}}
+    clearTimeout(this.wd);clearInterval(this.rt);this.wd=null;this.rt=null;
+    this.busy=false;this.queue=[];
+    this.capHide();
+    var vb=$('voiceBtn');if(vb)vb.classList.remove('live');
+  },
+
+  cap:function(t){var c=$('caption');if(!c)return;clearTimeout(this.capT);var ct=$('capText');if(ct)ct.textContent=t;c.hidden=false;},
+  capSoon:function(){var self=this;clearTimeout(this.capT);this.capT=setTimeout(function(){if(!self.busy&&!self.queue.length)self.capHide();},700);},
+  capHide:function(){var c=$('caption');if(c)c.hidden=true;var vb=$('voiceBtn');if(vb)vb.classList.remove('live');},
+
+  toggle:function(){
+    voiceOn=!voiceOn;
+    if(!voiceOn)this.stop();
+    saveVoice();this.sync();
+    if(voiceOn)this.say('Озвучка включена. Нумерология считается вручную и читается вслух.',{priority:'high'});
+    else toast('озвучка выключена','warn');
+  },
+
+  sync:function(){
+    var on=$('icoVoiceOn'),off=$('icoVoiceOff'),b=$('voiceBtn');if(!b)return;
+    if(!this.supported){if(on)on.hidden=true;if(off)off.hidden=false;b.setAttribute('aria-pressed','false');return;}
+    if(on)on.hidden=!voiceOn;if(off)off.hidden=voiceOn;
+    b.setAttribute('aria-pressed',String(voiceOn));
+  }
+};
+function speak(t,o){Voice.say(t,o);}
+var autoT=null;
+function scheduleAuto(){
+  if(!vcfg.auto||!voiceOn)return;
+  clearTimeout(autoT);
+  autoT=setTimeout(function(){speak(summarySpeech(),{priority:'high',key:'summary'});},1500);
+}
+
+/* ---------- тексты для озвучки ---------- */
+function numSpeech(v){var n=NUM[v];if(!n)return '';
+  return 'Число '+v+'. '+n.t+'. '+n.d+' Сильные стороны: '+n.p.join(', ')+'. Зоны риска: '+n.s.join(', ')+'. Вопрос к себе: '+n.q;}
+function summarySpeech(){
+  if(!R)return 'Введите корректную дату рождения.';
+  var L=['Расчёт по дате '+R.dd.day+' '+MONTHS[R.dd.month-1]+' '+R.dd.year+' года.'];
+  L.push('Жизненный путь '+R.lp.v+'. '+(NUM[R.lp.v]||{}).t+'.');
+  if(R.ex)L.push('Число судьбы '+R.ex.v+'. '+(NUM[R.ex.v]||{}).t+'.');
+  if(R.so)L.push('Число души '+R.so.v+'. '+(NUM[R.so.v]||{}).t+'.');
+  if(R.pe)L.push('Число личности '+R.pe.v+'. '+(NUM[R.pe.v]||{}).t+'.');
+  L.push('Число дня рождения '+R.bd.v+'.');
+  if(R.mat)L.push('Число зрелости '+R.mat.v+'.');
+  L.push('Персональный год '+R.py.v+', месяц '+R.pm.v+', день '+R.pd.v+'.');
+  if(R.karm.length)L.push('Отмечены числа кармического долга: '+R.karm.join(', ')+'. Это традиционная символика уроков, а не наказание.');
+  L.push('Нумерология не является наукой и прогнозом.');
+  return L.join(' ');
+}
+function stepsSpeech(){
+  if(!R)return '';
+  var d=R.dd,L=['Арифметика по шагам.'];
+  if(st.detail==='short'){
+    L.push('Дата '+d.d+'.'+d.m+'.'+d.y+'. Жизненный путь '+R.lp.v+'.');
+    if(R.np.count)L.push('Судьба '+R.ex.v+', душа '+R.so.v+', личность '+R.pe.v+', зрелость '+R.mat.v+'.');
+    else L.push('Имя не задано, числа имени не считаются.');
+    L.push('День рождения '+R.bd.v+'.');
+    return L.join(' ');
+  }
+  L.push('Цифры даты: '+d.str.split('').join(' плюс ')+' равно '+R.sum+'.');
+  L.push('Жизненный путь: '+R.lp.chain.join(' затем ')+' равно '+R.lp.v+'.');
+  if(R.np.count){
+    L.push('В имени учтено букв: '+R.np.count+'. Сумма значений '+R.np.all+'.');
+    L.push('Судьба: '+R.ex.chain.join(' затем ')+' равно '+R.ex.v+'.');
+    L.push('Душа, гласные: '+R.np.vow+', свёртка '+R.so.chain.join(' затем ')+' равно '+R.so.v+'.');
+    L.push('Личность, согласные: '+R.np.con+', свёртка '+R.pe.chain.join(' затем ')+' равно '+R.pe.v+'.');
+    L.push('Зрелость: '+R.lp.v+' плюс '+R.ex.v+', свёртка '+R.mat.chain.join(' затем ')+' равно '+R.mat.v+'.');
+  }else L.push('Имя не задано, числа имени не считаются.');
+  L.push('День рождения: '+R.bd.chain.join(' затем ')+' равно '+R.bd.v+'.');
+  if(st.showMatrix){
+    L.push('Рабочие числа квадрата: первое '+R.work[0]+', второе '+R.work[1]+', третье '+R.work[2]+', четвёртое '+R.work[3]+'.');
+    L.push('Третье число получено вычитанием удвоенной первой цифры дня, это '+R.firstDigit+'.');
+  }
+  return L.join(' ');
+}
+function matrixSpeech(){
+  if(!R||!st.showMatrix)return 'Квадрат пифагора отключён.';
+  var L=['Квадрат пифагора.'];
+  [1,2,3,4,5,6,7,8,9].forEach(function(n){var c=R.counts[n];L.push(n+', '+CELL[n].n+': '+c+'. '+CELL[n].d[Math.min(c,5)]+'.');});
+  return L.join(' ');
+}
+function cyclesSpeech(){
+  if(!R)return '';
+  return 'Персональные циклы. Год '+R.now.getFullYear()+': число '+R.py.v+', '+(NUM[R.py.v]||{}).t+'. Месяц '+(R.now.getMonth()+1)+': число '+R.pm.v+', '+(NUM[R.pm.v]||{}).t+'. День '+R.now.getDate()+': число '+R.pd.v+', '+(NUM[R.pd.v]||{}).t+'.';
+}
+function lettersSpeech(){
+  var L=['Таблица букв, система '+(st.system==='pyth'?'пифагорейская':'халдейская')+'.'];
+  for(var i=0;i<RU.length;i++){var c=RU[i];
+    if(c==='ъ'){L.push('твёрдый знак не учитывается.');continue;}
+    if(c==='ь'){L.push('мягкий знак не учитывается.');continue;}
+    L.push(c.toUpperCase()+' — '+letterVal(c,st.system)+(isVowel(c)?', гласная':''));}
+  return L.join(' ');
+}
+function honestySpeech(){
+  var L=['Честно о методе.'];
+  Array.prototype.forEach.call($('honList').children,function(li){L.push(li.textContent.trim());});
+  return L.join(' ');
+}
+function numsSpeech(){
+  var keys=curFilter==='base'?[1,2,3,4,5,6,7,8,9]:curFilter==='master'?[11,22,33]:[1,2,3,4,5,6,7,8,9,11,22,33];
+  return 'Справочник чисел. '+keys.map(function(v){return numSpeech(v);}).join(' ');
+}
+
+/* ---------- рендер ---------- */
+function ncard(label,obj,title,color){
+  if(!obj)return '<div class="ncard" style="--nc:var(--mut)"><span class="nl">'+esc(label)+'</span><span class="nv">—</span><span class="nt">введите фио</span></div>';
+  var info=NUM[obj.v]||{t:'число'};
+  return '<button class="ncard" style="--nc:'+color+'" data-goto="'+obj.v+'"><span class="nl">'+esc(label)+'</span><span class="nv">'+obj.v+'</span><span class="nt">'+esc(title||info.t)+'</span></button>';
+}
+function renderCards(){
+  var h='';
+  h+=ncard('жизненный путь',R.lp,'главное число даты','var(--gold)');
+  h+=ncard('судьба (имя)',R.ex,'выражение через имя','var(--cyan)');
+  h+=ncard('душа (гласные)',R.so,'внутреннее желание','var(--magenta)');
+  h+=ncard('личность (согласные)',R.pe,'внешнее впечатление','var(--green)');
+  h+=ncard('день рождения',R.bd,'врождённый навык','var(--amber)');
+  h+=ncard('зрелость',R.mat,'путь + имя','var(--violet)');
+  h+=ncard('персональный год',R.py,'тема текущего года','var(--blue)');
+  $('cards').innerHTML=h;
+  $('chipPath').innerHTML='путь <b>'+R.lp.v+'</b>';
+  var nodes=$('cards').querySelectorAll('.ncard');
+  [R.lp,R.ex,R.so,R.pe,R.bd,R.mat,R.py].forEach(function(o,i){
+    if(o&&(o.v===11||o.v===22||o.v===33)){var b=document.createElement('span');b.className='badge';b.textContent='мастер';nodes[i].appendChild(b);}});
+  Array.prototype.forEach.call(nodes,function(b){b.addEventListener('click',function(){if(!b.dataset.goto)return;var v=+b.dataset.goto;gotoNum(v);speak(numSpeech(v),{priority:'high'});});});
+}
+function renderSteps(){
+  $('stepsBox').hidden=!st.showSteps;if(!st.showSteps)return;
+  var d=R.dd,L=[];
+  L.push('<div><span class="k">дата:</span> '+esc(d.d+'.'+d.m+'.'+d.y)+'  <span class="k">цифры:</span> '+d.str.split('').join(' + ')+' = <b>'+R.sum+'</b></div>');
+  L.push('<div><span class="k">жизненный путь:</span> '+chainStr(R.lp)+' = <span class="v">'+R.lp.v+'</span></div>');
+  if(R.np.count){
+    L.push('<div><span class="k">имя:</span> букв учтено '+R.np.count+' (знаки пропущены), система «'+(st.system==='pyth'?'пифагорейская':'халдейская')+'»</div>');
+    L.push('<div><span class="k">судьба:</span> сумма букв '+R.np.all+' → '+chainStr(R.ex)+' = <span class="v">'+R.ex.v+'</span></div>');
+    L.push('<div><span class="k">душа (гласные):</span> '+R.np.vow+' → '+chainStr(R.so)+' = <span class="v">'+R.so.v+'</span></div>');
+    L.push('<div><span class="k">личность (согласные):</span> '+R.np.con+' → '+chainStr(R.pe)+' = <span class="v">'+R.pe.v+'</span></div>');
+    L.push('<div><span class="k">зрелость:</span> '+R.lp.v+' + '+R.ex.v+' = '+(R.lp.v+R.ex.v)+' → '+chainStr(R.mat)+' = <span class="v">'+R.mat.v+'</span></div>');
+  }else L.push('<div><span class="k">имя:</span> не задано — числа судьбы, души, личности и зрелости не считаются</div>');
+  L.push('<div><span class="k">день рождения:</span> '+d.day+' → '+chainStr(R.bd)+' = <span class="v">'+R.bd.v+'</span></div>');
+  L.push('<div><span class="k">персональный год:</span> sum('+d.day+')+sum('+d.month+')+sum('+R.now.getFullYear()+') → '+chainStr(R.py)+' = <span class="v">'+R.py.v+'</span></div>');
+  if(st.showMatrix){
+    if(st.detail==='short'){
+      L.push('<div><span class="k">квадрат:</span> рабочие числа '+R.work.join(', ')+' · пул '+esc(R.pool)+'</div>');
+    }else{
+      L.push('<div><span class="k">квадрат пифагора — рабочие числа:</span></div>');
+      L.push('<div>  1-е = сумма цифр даты = <b>'+R.work[0]+'</b></div>');
+      L.push('<div>  2-е = сумма цифр 1-го = <b>'+R.work[1]+'</b></div>');
+      L.push('<div>  3-е = 1-е − 2 × первая цифра дня ('+R.firstDigit+') = '+R.work[0]+' − '+(2*R.firstDigit)+' = <b>'+R.work[2]+'</b></div>');
+      L.push('<div>  4-е = сумма цифр |3-го| = <b>'+R.work[3]+'</b></div>');
+      L.push('<div>  <span class="k">пул цифр:</span> '+esc(R.pool)+' (нули не считаются)</div>');
+    }
+  }
+  if(R.karm.length)L.push('<div><span class="m">кармический долг в цепочках (включая циклы): '+R.karm.join(', ')+'</span></div>');
+  $('steps').innerHTML=L.join('');
+}
+function renderMatrix(){
+  $('matrixBox').hidden=!st.showMatrix;if(!st.showMatrix)return;
+  var order=[1,4,7,2,5,8,3,6,9],h='';
+  order.forEach(function(n){var c=R.counts[n],txt=c?String(n).repeat(Math.min(c,6)):'—';
+    h+='<button class="mcell'+(c?'':' empty')+'" data-cell="'+n+'"><span class="md">'+n+'</span><span class="mc">'+txt+'</span><span class="mn">'+CELL[n].n+'</span></button>';});
+  $('matrix').innerHTML=h;
+  Array.prototype.forEach.call($('matrix').querySelectorAll('.mcell'),function(b){
+    b.addEventListener('click',function(){
+      Array.prototype.forEach.call($('matrix').querySelectorAll('.mcell'),function(x){x.classList.remove('act');});
+      b.classList.add('act');var n=+b.dataset.cell,c=R.counts[n],txt=CELL[n].d[Math.min(c,5)];
+      $('matrixInfo').innerHTML='<b>'+n+' — '+CELL[n].n+' ('+c+' шт.)</b><br>'+txt+'.';
+      SFX.play('tick');speak(n+', '+CELL[n].n+'. Количество '+c+'. '+txt+'.',{priority:'high'});
+    });
+  });
+  $('matrixInfo').innerHTML='<b>нажмите ячейку</b> — увидите и услышите, как традиция читает количество цифр. это символика, а не оценка человека.';
+}
+function renderCycles(){
+  $('cyclesBox').hidden=false;
+  var y=R.now.getFullYear(),m=R.now.getMonth()+1,d=R.now.getDate(),h='';
+  h+='<div class="cyc"><div class="cl">год '+y+'</div><div class="cv">'+R.py.v+'</div><div class="cd">'+esc((NUM[R.py.v]||{}).t||'')+'</div></div>';
+  h+='<div class="cyc"><div class="cl">месяц '+m+'</div><div class="cv">'+R.pm.v+'</div><div class="cd">'+esc((NUM[R.pm.v]||{}).t||'')+'</div></div>';
+  h+='<div class="cyc"><div class="cl">день '+d+'</div><div class="cv">'+R.pd.v+'</div><div class="cd">'+esc((NUM[R.pd.v]||{}).t||'')+'</div></div>';
+  $('cycles').innerHTML=h;
+}
+function renderKarmic(){
+  if(!st.karmic){$('karmicBox').innerHTML='<div class="ok">проверка кармических чисел отключена.</div>';return;}
+  if(!R.karm.length){$('karmicBox').innerHTML='<div class="ok">кармических чисел (13 / 14 / 16 / 19) в цепочках свёртки не встретилось.</div>';return;}
+  var h='<div class="karm"><b>отмечены числа кармического долга</b> <button class="miniSnd" id="readKarm" title="озвучить" aria-label="озвучить кармические числа"><svg class="ic"><use href="#i-voice"/></svg></button>';
+  R.karm.forEach(function(k){h+='<div style="margin-top:8px"><b>'+KARM[k].t+'</b> — '+KARM[k].d+'</div>';});
+  h+='<div style="margin-top:10px;color:var(--mut)">это традиционная символика «уроков», а не наказание и не прогноз.</div></div>';
+  $('karmicBox').innerHTML=h;
+  $('readKarm').addEventListener('click',function(){
+    speak('Кармический долг. '+R.karm.map(function(k){return KARM[k].t+'. '+KARM[k].d;}).join(' ')+' Это символика уроков, а не наказание.',{priority:'high'});});
+}
+function renderWheel(){
+  var vals=[1,2,3,4,5,6,7,8,9,11,22,33],g=$('wspin'),h='';
+  vals.forEach(function(v,i){
+    var a=(i*30-90)*Math.PI/180,x=200+146*Math.cos(a),y=200+146*Math.sin(a),mst=v>9;
+    h+='<g class="wnode'+(mst?' mst':'')+(R&&R.lp.v===v?' act':'')+'" data-n="'+v+'" transform="translate('+x.toFixed(1)+','+y.toFixed(1)+')" tabindex="0" role="button" aria-label="число '+v+'"><g class="wcount"><circle r="21"/><text y="1">'+v+'</text></g></g>';
+  });
+  g.innerHTML=h;
+  Array.prototype.forEach.call(g.querySelectorAll('.wnode'),function(nd){
+    function act(){var v=+nd.dataset.n;showWheelInfo(v);SFX.play('soft');speak(numSpeech(v),{priority:'high'});}
+    nd.addEventListener('click',act);
+    nd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}});
+  });
+}
+function showWheelInfo(v){
+  var n=NUM[v];if(!n)return;
+  $('wheelInfo').innerHTML='<b>'+v+' — '+esc(n.t)+'</b>'+esc(n.d)+
+    '<div style="margin-top:8px;display:flex;gap:7px;flex-wrap:wrap"><button class="btn sm ghost" id="wGo">в справочник</button><button class="btn cy sm" id="wRead"><svg class="ic"><use href="#i-voice"/></svg> слушать</button></div>';
+  $('wGo').addEventListener('click',function(){gotoNum(v);});
+  $('wRead').addEventListener('click',function(){speak(numSpeech(v),{priority:'high'});});
+}
+function animateCenter(to){
+  var el=$('wCenter');
+  if(RM||lastCenter===to){el.textContent=to;lastCenter=to;return;}
+  lastCenter=to;
+  var start=performance.now(),dur=650;
+  function tick(t){var p=Math.min(1,(t-start)/dur);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);else el.textContent=to;}
+  requestAnimationFrame(tick);
+}
+function render(){
+  R=compute(st);
+  if(!R){
+    $('cards').innerHTML='<div class="ok">введите корректную дату рождения.</div>';
+    $('steps').innerHTML='';$('matrix').innerHTML='';$('matrixInfo').innerHTML='';$('cycles').innerHTML='';$('karmicBox').innerHTML='';
+    $('stepsBox').hidden=true;$('matrixBox').hidden=true;$('cyclesBox').hidden=true;
+    $('chipPath').innerHTML='путь <b>—</b>';
+    $('wCenter').textContent='—';lastCenter=null;
+    renderWheel();
+    return;
+  }
+  renderCards();renderSteps();renderMatrix();renderCycles();renderKarmic();renderWheel();animateCenter(R.lp.v);renderLetters();
+}
+function gotoNum(v){
+  var el=document.querySelector('.numCard[data-n="'+v+'"]');
+  if(!el){setFilter('all');el=document.querySelector('.numCard[data-n="'+v+'"]');}
+  if(el){el.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});el.classList.remove('pulse');void el.offsetWidth;el.classList.add('pulse');}
+  SFX.play('soft');
+}
+
+/* ---------- справочник ---------- */
+var curFilter='all';
+function setFilter(f){curFilter=f;renderFilters();renderNums();}
+function renderNums(){
+  var keys=[1,2,3,4,5,6,7,8,9,11,22,33],h='';
+  keys.forEach(function(v){
+    if(curFilter==='base'&&v>9)return;if(curFilter==='master'&&v<10)return;
+    var n=NUM[v],c=COLORS[v];
+    h+='<article class="card numCard reveal" data-n="'+v+'" style="--nc:'+c+'"><div class="nh"><div class="nn">'+v+'</div>'+
+      '<div style="flex:1"><h3>'+esc(n.t)+'</h3><div class="kw">'+esc(n.kw)+'</div></div>'+
+      '<button class="miniSnd" data-read="'+v+'" title="слушать число '+v+'" aria-label="слушать число '+v+'"><svg class="ic"><use href="#i-voice"/></svg></button></div>'+
+      '<p>'+esc(n.d)+'</p><ul>'+n.p.map(function(x){return '<li>сильная сторона: '+esc(x)+'</li>';}).join('')+n.s.map(function(x){return '<li>зона риска: '+esc(x)+'</li>';}).join('')+'</ul>'+
+      '<div class="q">вопрос к себе: '+esc(n.q)+'</div></article>';
+  });
+  $('numGrid').innerHTML=h;
+  Array.prototype.forEach.call($('numGrid').querySelectorAll('[data-read]'),function(b){
+    b.addEventListener('click',function(e){e.stopPropagation();speak(numSpeech(+b.dataset.read),{priority:'high'});SFX.play('soft');});});
+  observeReveals();
+}
+function renderFilters(){
+  $('numFilter').innerHTML=[['all','все'],['base','базовые 1–9'],['master','мастер 11 / 22 / 33']].map(function(f){
+    return '<button class="fchip'+(curFilter===f[0]?' on':'')+'" data-f="'+f[0]+'">'+f[1]+'</button>';}).join('');
+  Array.prototype.forEach.call($('numFilter').children,function(b){b.addEventListener('click',function(){setFilter(b.dataset.f);SFX.play('tick');});});
+}
+function renderLetters(){
+  var sys=st.system,h='';
+  for(var i=0;i<RU.length;i++){
+    var c=RU[i],skip=(c==='ъ'||c==='ь'),v=letterVal(c,sys),vw=!skip&&isVowel(c),tr=sys==='chald'?(TR[c]||'—'):'';
+    h+='<div class="let'+(vw?' vow':'')+'"><div class="l">'+c.toUpperCase()+'</div><div class="v">'+(skip?'—':v)+'</div>'+(tr?'<div class="t">'+esc(tr)+'</div>':'')+'</div>';
+  }
+  $('letGrid').innerHTML=h;
+  $('letNote').textContent=sys==='pyth'
+    ?'пифагорейская система: 33 буквы русского алфавита по кругу 1–9 (А=1, Б=2 … З=9, И=1 и далее).'
+    :'халдейская система: буква транслитерируется в латиницу, затем каждой латинской букве присваивается значение 1–8 (девятка не используется).';
+}
+
+/* ---------- совместимость ---------- */
+var lastCompat='';
+function renderCompat(silent){
+  var a=dateDigits($('dateA').value),b=dateDigits($('dateB').value);
+  if(!a||!b){$('compatOut').innerHTML='<div class="ok">укажите обе корректные даты.</div>';lastCompat='';return;}
+  var la=reduce(a.str.split('').map(Number).reduce(function(x,y){return x+y;},0),st.master);
+  var lb=reduce(b.str.split('').map(Number).reduce(function(x,y){return x+y;},0),st.master);
+  var pair=reduce(la.v+lb.v,st.master);
+  $('compatOut').innerHTML='<div class="compatBig"><div class="cn">'+pair.v+'</div><div style="flex:1;min-width:200px">'+
+    '<div style="font-weight:800;margin-bottom:4px">число пары — '+pair.v+'</div>'+
+    '<div style="color:var(--mut);font-size:.9rem">'+esc(COMPAT[pair.v]||'')+'</div>'+
+    '<div style="margin-top:8px;font-family:ui-monospace,monospace;font-size:.78rem;color:var(--mut)">пути: '+la.v+' и '+lb.v+' → '+la.v+' + '+lb.v+' = '+(la.v+lb.v)+' → '+pair.v+'</div>'+
+    '<button class="btn cy sm" id="readCompat" style="margin-top:10px"><svg class="ic"><use href="#i-voice"/></svg> слушать</button>'+
+    '</div></div><p class="hint">это символическая рамка для разговора, а не оценка совместимости и не прогноз отношений.</p>';
+  lastCompat='Совместимость. Жизненный путь первого '+la.v+', второго '+lb.v+'. Сумма '+(la.v+lb.v)+', свёртка даёт число пары '+pair.v+'. '+(COMPAT[pair.v]||'')+' Это символическая рамка для разговора, а не прогноз отношений.';
+  $('readCompat').addEventListener('click',function(){speak(lastCompat,{priority:'high'});});
+  if(!silent)SFX.play('bell');
+}
+
+/* ---------- история ---------- */
+function loadHist(){var h=store.get(K.hist,[]);return Array.isArray(h)?h:[];}
+function saveHist(h){store.set(K.hist,h.slice(0,20));}
+function addHist(){
+  if(!R){toast('нечего сохранять','warn');return;}
+  var h=loadHist();
+  h.unshift({ts:Date.now(),birth:st.birth,name:st.name,system:st.system,lp:R.lp.v,ex:R.ex?R.ex.v:null,so:R.so?R.so.v:null,pe:R.pe?R.pe.v:null});
+  saveHist(h);renderHist();SFX.play('bell');toast('сохранено в историю','ok');
+  speak('Расчёт сохранён в историю. Жизненный путь '+R.lp.v+'.',{priority:'high'});
+}
+function renderHist(){
+  var h=loadHist();
+  if(!h.length){$('histList').innerHTML='<div class="empty">пока пусто — нажмите «в историю» в панели расчёта</div>';return;}
+  $('histList').innerHTML=h.map(function(x,i){
+    var d=new Date(x.ts).toLocaleString('ru-RU',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+    return '<div class="hitem"><div class="hi"><div class="hd">'+esc(d)+' · '+esc(x.system==='pyth'?'пифагорейская':'халдейская')+'</div>'+
+      '<div class="hn">'+esc(x.name||'без имени')+' · '+esc(x.birth)+'</div>'+
+      '<div class="hd">путь <span class="hv">'+x.lp+'</span>'+(x.ex?' · судьба <span class="hv">'+x.ex+'</span>':'')+(x.so?' · душа <span class="hv">'+x.so+'</span>':'')+'</div></div>'+
+      '<button class="btn ghost sm" data-load="'+i+'">восстановить</button><button class="btn dg sm" data-del="'+i+'">удалить</button></div>';
+  }).join('');
+  Array.prototype.forEach.call($('histList').querySelectorAll('[data-load]'),function(b){
+    b.addEventListener('click',function(){
+      var x=loadHist()[+b.dataset.load];if(!x)return;
+      st.birth=x.birth;st.name=x.name||'';st.system=x.system||'pyth';
+      sanitizeState();saveState();syncInputs();render();renderCompat(true);SFX.play('soft');toast('восстановлено','ok');
+    });
+  });
+  Array.prototype.forEach.call($('histList').querySelectorAll('[data-del]'),function(b){
+    b.addEventListener('click',function(){
+      var hh=loadHist();hh.splice(+b.dataset.del,1);saveHist(hh);renderHist();SFX.play('tick');toast('удалено');
+    });
+  });
+}
+
+/* ---------- экспорт ---------- */
+function buildReport(){
+  if(!R)return '';
+  var L=[];
+  L.push('АНТИ-ИИ НУМЕРОЛОГИЯ — отчёт');
+  L.push('дата: '+R.dd.d+'.'+R.dd.m+'.'+R.dd.y);
+  L.push('имя: '+(st.name||'—')+' · система: '+(st.system==='pyth'?'пифагорейская':'халдейская'));
+  L.push('');
+  L.push('жизненный путь: '+R.lp.v+' ('+R.lp.chain.join(' → ')+')');
+  if(R.ex)L.push('судьба: '+R.ex.v+' ('+R.ex.chain.join(' → ')+')');
+  if(R.so)L.push('душа: '+R.so.v+' ('+R.so.chain.join(' → ')+')');
+  if(R.pe)L.push('личность: '+R.pe.v+' ('+R.pe.chain.join(' → ')+')');
+  L.push('день рождения: '+R.bd.v+' ('+R.bd.chain.join(' → ')+')');
+  if(R.mat)L.push('зрелость: '+R.mat.v+' ('+R.mat.chain.join(' → ')+')');
+  L.push('персональный год: '+R.py.v+' · месяц: '+R.pm.v+' · день: '+R.pd.v);
+  if(R.karm.length)L.push('кармический долг: '+R.karm.join(', '));
+  L.push('');
+  L.push('квадрат пифагора (рабочие числа): '+R.work.join(', '));
+  L.push('пул цифр: '+R.pool);
+  [1,2,3,4,5,6,7,8,9].forEach(function(n){L.push(n+' '+CELL[n].n+': '+R.counts[n]+' — '+CELL[n].d[Math.min(R.counts[n],5)]);});
+  L.push('');
+  L.push('нумерология — не наука и не прогноз. это культурная традиция символов.');
+  return L.join('\n');
+}
+
+/* ---------- reveal ---------- */
+var io=null;
+function observeReveals(){
+  if(RM||!('IntersectionObserver' in window)){Array.prototype.forEach.call(document.querySelectorAll('.reveal'),function(e){e.classList.add('in');});return;}
+  if(!io){io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.1});}
+  Array.prototype.forEach.call(document.querySelectorAll('.reveal:not(.in)'),function(e){io.observe(e);});
+}
+
+/* ---------- логотип / favicon / png / манифест / портативная копия ---------- */
+var Fav={data:null,mUrl:null};
+function assetHint(need){
+  $('assetMsg').textContent=need
+    ?'favicon.ico недоступен напрямую (file://). выберите файл логотипа вручную — после этого заработают png, манифест и вшивка иконки в портативную копию.'
+    :'логотип загружен: png, манифест и портативная копия с вшитой иконкой готовы. браузер может спросить разрешение на несколько загрузок.';
+}
+function needFav(){toast('сначала выберите файл логотипа (favicon.ico)','warn');assetHint(true);try{$('assetFile').focus();}catch(e){}}
+function setFav(u){
+  Fav.data=u;
+  if($('logoW').classList.contains('noimg')){$('logoImg').src=u;$('logoW').classList.remove('noimg');}
+  assetHint(false);
+  buildManifest();
+}
+function drawFav(size,cb){
+  if(!Fav.data){needFav();return;}
+  var im=new Image();
+  im.onload=function(){
+    var c=document.createElement('canvas');c.width=c.height=size;var x=c.getContext('2d');
+    x.fillStyle='#070a18';x.fillRect(0,0,size,size);
+    var pad=Math.round(size*.08),s=size-2*pad;
+    x.imageSmoothingEnabled=true;try{x.imageSmoothingQuality='high';}catch(e){}
+    x.drawImage(im,pad,pad,s,s);
+    try{cb(c.toDataURL('image/png'));}catch(e){toast('браузер заблокировал canvas (file://) — выберите favicon вручную','bad');assetHint(true);}
+  };
+  im.onerror=function(){needFav();};
+  im.src=Fav.data;
+}
+function drawOg(cb){
+  if(!Fav.data){needFav();return;}
+  var im=new Image();
+  im.onload=function(){
+    var c=document.createElement('canvas');c.width=1200;c.height=630;var x=c.getContext('2d');
+    var g=x.createLinearGradient(0,0,1200,630);g.addColorStop(0,'#0b1024');g.addColorStop(1,'#070a18');
+    x.fillStyle=g;x.fillRect(0,0,1200,630);
+    x.strokeStyle='rgba(245,184,61,.10)';x.lineWidth=1;
+    for(var i=0;i<=1200;i+=52){x.beginPath();x.moveTo(i,0);x.lineTo(i,630);x.stroke();}
+    for(var j=0;j<=630;j+=52){x.beginPath();x.moveTo(0,j);x.lineTo(1200,j);x.stroke();}
+    x.fillStyle='rgba(245,184,61,.12)';x.beginPath();x.arc(210,315,190,0,7);x.fill();
+    x.drawImage(im,90,195,240,240);
+    x.fillStyle='#e9ecff';x.font='900 72px -apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    x.fillText('анти-ии нумерология',380,265);
+    x.fillStyle='#93a0c8';x.font='400 37px -apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    x.fillText('числа, которые можно проверить вручную',380,325);
+    x.fillStyle='#f5b83d';x.font='700 30px -apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    x.fillText('бесплатно · офлайн · без нейросетей',380,390);
+    x.fillStyle='#93a0c8';x.font='400 26px -apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    x.fillText('ancf-hue.github.io/anti-ai-numerology',380,560);
+    try{cb(c.toDataURL('image/png'));}catch(e){toast('браузер заблокировал canvas (file://) — выберите favicon вручную','bad');assetHint(true);}
+  };
+  im.onerror=function(){needFav();};
+  im.src=Fav.data;
+}
+function buildManifest(){
+  if(!Fav.data)return;
+  drawFav(192,function(u192){
+    drawFav(512,function(u512){
+      var m={name:'анти-ии нумерология',short_name:'нумерология',description:'числа, которые можно проверить вручную. бесплатно, офлайн, без нейросетей.',lang:'ru',start_url:'.',scope:'.',display:'standalone',background_color:'#070a18',theme_color:'#070a18',
+        icons:[{src:u192,sizes:'192x192',type:'image/png',purpose:'any'},{src:u512,sizes:'512x512',type:'image/png',purpose:'any'}]};
+      try{
+        if(Fav.mUrl)URL.revokeObjectURL(Fav.mUrl);
+        Fav.mUrl=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:'application/manifest+json'}));
+        $('manifestLink').href=Fav.mUrl;
+      }catch(e){}
+    });
+  });
+  drawFav(180,function(u){try{$('appleIcon').href=u;}catch(e){}});
+}
+function loadFav(){
+  var ok=false;
+  try{
+    if(window.fetch){
+      ok=true;
+      fetch('favicon.ico').then(function(r){if(!r.ok)throw 0;return r.blob();}).then(function(b){
+        var fr=new FileReader();fr.onload=function(){setFav(fr.result);};fr.onerror=function(){fallbackImg();};fr.readAsDataURL(b);
+      }).catch(function(){fallbackImg();});
+    }
+  }catch(e){ok=false;}
+  if(!ok)fallbackImg();
+}
+function fallbackImg(){
+  var im=new Image();
+  im.onload=function(){
+    try{var c=document.createElement('canvas');c.width=c.height=64;var x=c.getContext('2d');x.drawImage(im,0,0,64,64);setFav(c.toDataURL('image/png'));}
+    catch(e){assetHint(true);}
+  };
+  im.onerror=function(){assetHint(true);};
+  im.src='favicon.ico';
+}
+$('logoImg').addEventListener('error',function(){$('logoW').classList.add('noimg');});
+if($('logoImg').complete&&$('logoImg').naturalWidth===0)$('logoW').classList.add('noimg');
+
+/* ---------- обработчики ---------- */
+function on(id,ev,fn){var e=$(id);if(e)e.addEventListener(ev,fn);}
+on('birth','input',function(){st.birth=this.value;saveState();render();scheduleAuto();});
+on('fname','input',function(){st.name=this.value;saveState();render();scheduleAuto();});
+on('system','change',function(){st.system=this.value;saveState();render();scheduleAuto();});
+on('detail','change',function(){st.detail=this.value;saveState();render();scheduleAuto();});
+on('master','change',function(){st.master=this.checked;saveState();render();renderCompat(true);scheduleAuto();});
+on('karmic','change',function(){st.karmic=this.checked;saveState();render();});
+on('showSteps','change',function(){st.showSteps=this.checked;saveState();render();});
+on('showMatrix','change',function(){st.showMatrix=this.checked;saveState();render();});
+
+on('readAll','click',function(){speak(summarySpeech(),{priority:'high'});SFX.play('soft');});
+on('heroListen','click',function(){speak(summarySpeech(),{priority:'high'});SFX.play('soft');});
+on('readSteps','click',function(){speak(stepsSpeech(),{priority:'high'});SFX.play('soft');});
+on('readMatrix','click',function(){speak(matrixSpeech(),{priority:'high'});SFX.play('soft');});
+on('readCycles','click',function(){speak(cyclesSpeech(),{priority:'high'});SFX.play('soft');});
+on('readNums','click',function(){speak(numsSpeech(),{priority:'high'});SFX.play('soft');});
+on('readLetters','click',function(){speak(lettersSpeech(),{priority:'high'});SFX.play('soft');});
+on('readHonesty','click',function(){speak(honestySpeech(),{priority:'high'});SFX.play('soft');});
+
+on('saveBtn','click',addHist);
+on('randBtn','click',function(){
+  var y=1950+Math.floor(Math.random()*55),m=1+Math.floor(Math.random()*12),d=1+Math.floor(Math.random()*28);
+  st.birth=y+'-'+String(m).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+  saveState();syncInputs();render();SFX.play('tick');toast('пример даты');
+});
+on('resetBtn','click',function(){
+  st=Object.assign({},DEF);saveState();syncInputs();render();renderCompat(true);SFX.play('soft');toast('сброшено');
+});
+on('copyBtn','click',function(){copyText(buildReport(),this);});
+on('txtBtn','click',function(){
+  var b=new Blob([buildReport()],{type:'text/plain;charset=utf-8'});
+  download('numerology-report.txt',b);toast('файл сохранён','ok');
+});
+
+on('compatBtn','click',function(){renderCompat(false);});
+on('dateA','change',function(){renderCompat(false);});
+on('dateB','change',function(){renderCompat(false);});
+
+on('histJson','click',function(){
+  var b=new Blob([JSON.stringify(loadHist(),null,2)],{type:'application/json'});
+  download('numerology-history.json',b);toast('json сохранён','ok');
+});
+on('histTxt','click',function(){
+  var t=loadHist().map(function(x){return new Date(x.ts).toLocaleString('ru-RU')+' | '+x.birth+' | '+(x.name||'—')+' | путь '+x.lp;}).join('\n');
+  var b=new Blob([t],{type:'text/plain;charset=utf-8'});
+  download('numerology-history.txt',b);toast('txt сохранён','ok');
+});
+on('histClear','click',async function(){
+  if(await ask('Очистить историю?','Все сохранённые расчёты будут удалены безвозвратно.')){
+    store.del(K.hist);renderHist();toast('история очищена','ok');
+  }
+});
+
+on('copyPhone','click',function(){copyText($('phone').textContent,this);});
+on('phone','click',function(){copyText($('phone').textContent);});
+
+on('voiceBtn','click',function(){Voice.toggle();});
+on('voiceCfgBtn','click',function(){
+  var p=$('voicePanel');if(!p)return;
+  p.hidden=!p.hidden;
+  this.setAttribute('aria-expanded',String(!p.hidden));
+  if(!p.hidden)SFX.play('tick');
+});
+on('voiceClose','click',function(){$('voicePanel').hidden=true;$('voiceCfgBtn').setAttribute('aria-expanded','false');});
+on('voiceTest','click',function(){speak('Проверка голоса. Число жизненного пути считается сложением цифр даты рождения.',{priority:'high'});});
+on('voiceStop','click',function(){Voice.stop();});
+on('capStop','click',function(){Voice.stop();});
+
+on('dlOffline','click',function(){
+  var h=PRISTINE;
+  if(Fav.data){h=h.replace(/src="favicon\.ico"/g,'src="'+Fav.data+'"').replace(/href="favicon\.ico"/g,'href="'+Fav.data+'"');}
+  download('anti-ai-numerology-offline.html',new Blob([h],{type:'text/html;charset=utf-8'}));
+  toast(Fav.data?'портативная копия с вшитым логотипом, без ваших данных':'копия сохранена; логотип не вшит — выберите favicon и повторите','ok');
+});
+on('dlAssets','click',function(){
+  if(!Fav.data){needFav();return;}
+  toast('готовлю 4 png — разрешите несколько загрузок','warn');
+  drawOg(function(u){downloadData('og-image.png',u);});
+  setTimeout(function(){drawFav(180,function(u){downloadData('apple-touch-icon-180.png',u);});},600);
+  setTimeout(function(){drawFav(192,function(u){downloadData('icon-192.png',u);});},1200);
+  setTimeout(function(){drawFav(512,function(u){downloadData('icon-512.png',u);});},1800);
+});
+on('dlOg','click',function(){drawOg(function(u){downloadData('og-image.png',u);toast('og-image сохранён','ok');});});
+on('dl180','click',function(){drawFav(180,function(u){downloadData('apple-touch-icon-180.png',u);toast('png 180 сохранён','ok');});});
+on('dl192','click',function(){drawFav(192,function(u){downloadData('icon-192.png',u);toast('png 192 сохранён','ok');});});
+on('dl512','click',function(){drawFav(512,function(u){downloadData('icon-512.png',u);toast('png 512 сохранён','ok');});});
+on('prevOg','click',function(){drawOg(function(u){$('ogPrev').src=u;$('ogPrev').style.display='block';toast('предпросмотр готов','ok');});});
+on('assetFile','change',function(){
+  var f=this.files&&this.files[0];if(!f)return;
+  var fr=new FileReader();
+  fr.onload=function(){setFav(fr.result);$('logoImg').src=fr.result;$('logoW').classList.remove('noimg');toast('логотип загружен','ok');SFX.play('soft');};
+  fr.onerror=function(){toast('не удалось прочитать файл','bad');};
+  fr.readAsDataURL(f);
+});
+
+window.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){
+    if(!$('modal').hidden){closeM(false);return;}
+    if(!$('voicePanel').hidden){$('voicePanel').hidden=true;$('voiceCfgBtn').setAttribute('aria-expanded','false');return;}
+    Voice.stop();
+  }
+});
+
+/* ---------- инициализация ---------- */
+try{BG.init();}catch(e){console.error('BG.init',e);}
+try{syncInputs();}catch(e){console.error('syncInputs',e);}
+try{render();}catch(e){console.error('render',e);}
+try{renderFilters();}catch(e){console.error('renderFilters',e);}
+try{renderNums();}catch(e){console.error('renderNums',e);}
+try{renderLetters();}catch(e){console.error('renderLetters',e);}
+try{renderHist();}catch(e){console.error('renderHist',e);}
+try{syncSnd();}catch(e){console.error('syncSnd',e);}
+try{applyTheme();}catch(e){console.error('applyTheme',e);}
+try{Voice.init();}catch(e){console.error('Voice.init',e);}
+try{observeReveals();}catch(e){console.error('observeReveals',e);}
+try{renderCompat(true);}catch(e){console.error('renderCompat',e);}
+try{loadFav();}catch(e){console.error('loadFav',e);}
+
+})();
+</script>
+</body>
+</html>
